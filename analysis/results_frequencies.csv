@@ -1,0 +1,60 @@
+question,item,response,n,valid_n,percent
+2,2. Which best describes your current role?,Software developer/engineer,10,14,71.4
+2,2. Which best describes your current role?,Other technical role,4,14,28.6
+3,3. How long have you worked in a software-related role?,1–2 years,5,14,35.7
+3,3. How long have you worked in a software-related role?,6 months–1 year,4,14,28.6
+3,3. How long have you worked in a software-related role?,Less than 6 months,4,14,28.6
+3,3. How long have you worked in a software-related role?,3–5 years,1,14,7.1
+4,4. What type of organization do you work in?,IT department,4,13,30.8
+4,4. What type of organization do you work in?,Software company,4,13,30.8
+4,4. What type of organization do you work in?,Other,3,13,23.1
+4,4. What type of organization do you work in?,Prefer not to say,2,13,15.4
+5,5. Do you use AI tools for your software development work?,Yes,14,14,100.0
+8,8. Are the AI tools you use approved by your organization?,Some are approved,6,14,42.9
+8,8. Are the AI tools you use approved by your organization?,I am not sure,4,14,28.6
+8,8. Are the AI tools you use approved by your organization?,All are approved,3,14,21.4
+8,8. Are the AI tools you use approved by your organization?,None are approved,1,14,7.1
+9,9. How often do you use an AI tool that has not been officially approved?,Occasionally,5,14,35.7
+9,9. How often do you use an AI tool that has not been officially approved?,Not sure,3,14,21.4
+9,9. How often do you use an AI tool that has not been officially approved?,Sometimes,3,14,21.4
+9,9. How often do you use an AI tool that has not been officially approved?,Often,2,14,14.3
+9,9. How often do you use an AI tool that has not been officially approved?,Never,1,14,7.1
+11,11. How often do you share company-specific or confidential work information with an AI tool?,Sometimes,5,14,35.7
+11,11. How often do you share company-specific or confidential work information with an AI tool?,Never,4,14,28.6
+11,11. How often do you share company-specific or confidential work information with an AI tool?,Rarely,4,14,28.6
+11,11. How often do you share company-specific or confidential work information with an AI tool?,Not sure,1,14,7.1
+12,"12. Before sharing work information, how often do you remove details such as names or other identifying information?",Sometimes,4,14,28.6
+12,"12. Before sharing work information, how often do you remove details such as names or other identifying information?",Always,3,14,21.4
+12,"12. Before sharing work information, how often do you remove details such as names or other identifying information?",Often,3,14,21.4
+12,"12. Before sharing work information, how often do you remove details such as names or other identifying information?",Rarely,3,14,21.4
+12,"12. Before sharing work information, how often do you remove details such as names or other identifying information?",Never,1,14,7.1
+13,13. How do you mainly access AI tools for development work?,AI assistant in a code editor,6,14,42.9
+13,13. How do you mainly access AI tools for development work?,Website or browser,3,14,21.4
+13,13. How do you mainly access AI tools for development work?,Tool that can run commands or perform actions,3,14,21.4
+13,13. How do you mainly access AI tools for development work?,Not sure,2,14,14.3
+14,14. My organization has clear rules about using AI tools at work.,Neutral,5,14,35.7
+14,14. My organization has clear rules about using AI tools at work.,Agree,4,14,28.6
+14,14. My organization has clear rules about using AI tools at work.,Disagree,4,14,28.6
+14,14. My organization has clear rules about using AI tools at work.,Strongly disagree,1,14,7.1
+15,15. I know which AI tools are allowed in my workplace.,Agree,6,14,42.9
+15,15. I know which AI tools are allowed in my workplace.,Neutral,5,14,35.7
+15,15. I know which AI tools are allowed in my workplace.,Disagree,3,14,21.4
+16,16. My organization provides suitable AI tools for my work.,Neutral,6,14,42.9
+16,16. My organization provides suitable AI tools for my work.,Disagree,5,14,35.7
+16,16. My organization provides suitable AI tools for my work.,Strongly Agree,2,14,14.3
+16,16. My organization provides suitable AI tools for my work.,Agree,1,14,7.1
+17,17. Getting access to approved AI tools is difficult in my workplace.,Agree,6,14,42.9
+17,17. Getting access to approved AI tools is difficult in my workplace.,Neutral,5,14,35.7
+17,17. Getting access to approved AI tools is difficult in my workplace.,Disagree,2,14,14.3
+17,17. Getting access to approved AI tools is difficult in my workplace.,Strongly agree,1,14,7.1
+18,18. Workload or deadlines encourage developers to use AI tools.,Agree,5,14,35.7
+18,18. Workload or deadlines encourage developers to use AI tools.,Strongly Agree,4,14,28.6
+18,18. Workload or deadlines encourage developers to use AI tools.,Neutral,3,14,21.4
+18,18. Workload or deadlines encourage developers to use AI tools.,Disagree,1,14,7.1
+18,18. Workload or deadlines encourage developers to use AI tools.,Strongly disagree,1,14,7.1
+19,19. How concerned are you about sharing work information with external AI tools?,Moderately concerned,6,14,42.9
+19,19. How concerned are you about sharing work information with external AI tools?,Slightly concerned,5,14,35.7
+19,19. How concerned are you about sharing work information with external AI tools?,Very concerned,3,14,21.4
+20,20. What do you usually do before using AI-generated code in a project?,Review it and test it,10,14,71.4
+20,20. What do you usually do before using AI-generated code in a project?,Test it,3,14,21.4
+20,20. What do you usually do before using AI-generated code in a project?,Use it without checking,1,14,7.1
