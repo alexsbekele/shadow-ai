@@ -1,0 +1,16 @@
+question,item,response,n,valid_n,percent
+6,6. Which AI tools do you use? (Select all that apply),AI chat tools,12,14,85.7
+6,6. Which AI tools do you use? (Select all that apply),AI coding assistants,9,14,64.3
+6,6. Which AI tools do you use? (Select all that apply),IDE/editor plugins,5,14,35.7
+6,6. Which AI tools do you use? (Select all that apply),Other,2,14,14.3
+7,7. What do you mainly use AI tools for? (Select all that apply),Debugging,13,14,92.9
+7,7. What do you mainly use AI tools for? (Select all that apply),Writing code,11,14,78.6
+7,7. What do you mainly use AI tools for? (Select all that apply),Explaning code,9,14,64.3
+7,7. What do you mainly use AI tools for? (Select all that apply),Documentation,7,14,50.0
+7,7. What do you mainly use AI tools for? (Select all that apply),Testing,6,14,42.9
+10,10. What kind of information do you usually share with AI tools? (Select all that apply),General coding questions,13,14,92.9
+10,10. What kind of information do you usually share with AI tools? (Select all that apply),Sample code,11,14,78.6
+10,10. What kind of information do you usually share with AI tools? (Select all that apply),Error messages or logs,10,14,71.4
+10,10. What kind of information do you usually share with AI tools? (Select all that apply),Work-related source code,7,14,50.0
+10,10. What kind of information do you usually share with AI tools? (Select all that apply),Database structures,7,14,50.0
+10,10. What kind of information do you usually share with AI tools? (Select all that apply),Customer-related information,3,14,21.4
