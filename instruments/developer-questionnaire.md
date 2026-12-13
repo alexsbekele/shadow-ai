@@ -1,13 +1,11 @@
 # Developer Questionnaire
 
-**Project:** Shadow AI in Software Development: Organizational Governance and Developer Workarounds in Addis Ababa
-**Target Population:** Professional software developers in local software companies, fintech teams, and organizational IT departments in Addis Ababa, Ethiopia
-**Target Sample Size:** 25–35 developers across 3–5 organizations or technology teams (purposive and snowball sampling)
-**Estimated Completion Time:** 10–15 minutes (21 items)
-**Format:** Anonymous online questionnaire (Google Forms): multiple-choice, checkbox, 5-point Likert-scale, and one optional open-ended item
-**Status:** Final wording taken from the Google Forms version; structure, mapping, and validation notes carried over from the approved draft. 
-
----
+- **Project:** Shadow AI in Software Development: Organizational Governance and Developer Workarounds in Addis Ababa
+- **Target Population:** Professional software developers in local software companies, fintech teams, and organizational IT departments in Addis Ababa, Ethiopia
+- **Target Sample Size:** 25–35 developers across 3–5 organizations or technology teams (purposive and snowball sampling)
+- **Estimated Completion Time:** 10–15 minutes (21 items)
+- **Format:** Anonymous online questionnaire (Google Forms): multiple-choice, checkbox, 5-point Likert-scale, and one optional open-ended item
+- **Status:** Final wording taken from the Google Forms version; structure, mapping, and validation notes carried over from the approved draft. 
 
 ## Participant Information and Informed Consent
 
