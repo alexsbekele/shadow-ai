@@ -1,0 +1,11 @@
+predictor,outcome,n,rho,p_value
+policy_clarity,share_confidential,13,-0.47,0.102
+know_allowed,share_confidential,13,-0.7,0.008
+tools_suitable,share_confidential,13,-0.52,0.065
+access_difficulty,share_confidential,13,-0.16,0.6
+workload_pressure,share_confidential,13,-0.32,0.294
+policy_clarity,sensitive_types,14,0.09,0.75
+know_allowed,sensitive_types,14,0.01,0.964
+tools_suitable,sensitive_types,14,0.18,0.532
+access_difficulty,sensitive_types,14,-0.0,0.987
+workload_pressure,sensitive_types,14,0.01,0.971
