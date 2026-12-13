@@ -5,19 +5,19 @@
 
 ---
 
-## Implementation Status: Completed vs. Planned Activities
+## Implementation Status: Approved Plan vs. Executed Work
 
-To maintain an accurate record of project progress, completed foundational work is distinguished below from planned empirical activities. **No pilot testing or primary data collection has been conducted to date.**
+This document records the research design from the approved proposal alongside its final implementation status as of **December 13, 2026**. Deviations between the planned design and the executed study are documented transparently in [analysis/analysis-plan.md](../analysis/analysis-plan.md).
 
-| Status | Activity | Notes |
+| Status | Activity | Actual Implementation Notes |
 | :--- | :--- | :--- |
 | **Completed** | Research proposal approval | `Shadow_AI_Approved_Proposal.pdf` approved as the authoritative methodology baseline. |
-| **Completed** | Project context and repository setup | Scope, research questions, and methodology decisions documented in `.local/context/`; repository folder structure initialized. |
-| **Completed** | Finalize operational details & instruments | Confirm experience cutoff (6 vs. 12 months), finalize informed-consent wording, and develop/adapt the questionnaire and interview guide. |
-| **Completed** | Pilot testing | Pilot-test the structured questionnaire with 3–5 peers and document any clarity revisions prior to distribution. |
-| **completed** | Participant recruitment & data collection | Conduct concurrent developer survey (`n` = 25–35) and management interviews (`n` = 4–6), and gather non-confidential IT guidelines where available. |
-| **completed** | Data cleaning, analysis, & integration | Execute quantitative analysis, qualitative thematic analysis, and side-by-side RQ1–RQ3 mixed-methods comparison. |
-| **In Progress** | Final reporting & deliverables | Produce the final research report, anonymized dataset, analysis files, presentation slides, contribution statement, and AI usage declaration. |
+| **Completed** | Project context and repository setup | Scope, research questions, and repository folder structure initialized. |
+| **Completed** | Finalize instruments | Developed the 21-item Developer Questionnaire (`instruments/questionnaire/`) and 7-question Management Interview Guide (`instruments/interview-guide/`). *(Note: the deployed Google Form omitted the automated 6/12-month experience cutoff and the perceived-productivity-benefits items; see `analysis/analysis-plan.md` D3–D4.)* |
+| **Partially Completed** | Pilot testing | The **Management Interview Guide** was pilot-tested on December 10, 2026 with 3 senior software engineering students (18 minutes; revisions to Q3 and Q4 documented in `pilot-study/pilot-study-summary.md`). The **Developer Questionnaire** was not formally piloted prior to deployment. |
+| **Completed** | Participant recruitment & data collection | Collected `n = 16` survey submissions (`n = 14` consenting, vs. target 25–35) and `n = 3` management interviews (`P01`–`P03` on Dec 8, 10, 11, 2026, vs. target 4–6). No secondary company IT/security guidelines were obtained. |
+| **Completed** | Data cleaning, analysis, & integration | Executed Python quantitative analysis (`analysis/survey_analysis.py`), 6-phase thematic analysis (`analysis/interview_codebook.md`), and RQ1–RQ3 joint display (`analysis/joint_display.md`). |
+| **Completed** | Final reporting & deliverables | Produced the final report (`report/Shadow_AI_Final_Research_Report.pdf`), presentation slides (`presentation/Shadow-AI-in-Software-Development.pptx`), anonymized dataset, analysis files, contribution statement, and AI usage declaration. |
 
 ---
 
@@ -51,15 +51,15 @@ The study is situated within local software companies, fintech teams, and organi
 
 | Component | Target Sample Size / Scope | Purpose |
 | :--- | :--- | :--- |
-| **Questionnaire Pilot** | **3 to 5** peers | Verify question clarity and wording prior to distribution (planned). |
+| **Questionnaire Pilot** | **3 to 5** peers | Verify question clarity and wording prior to distribution *(planned in proposal; in practice, the Management Interview Guide was piloted with 3 peers while the questionnaire was not formally piloted)*. |
 | **Developer Survey** | **25 to 35** software developers across **3 to 5** accessible organizations or tech teams | Quantify tool-use patterns, data sensitivity, tool access, workplace drivers, and safety habits (RQ1–RQ3). |
 | **Management Interviews** | **4 to 6** team leads or IT managers | Capture organizational governance, purchasing/FX barriers, regulatory compliance views, risks, and safeguards (RQ3). |
 
 ---
 
-## 5. Data Collection Procedures
+## 5. Data Collection Procedures (Approved Plan)
 
-All instrument piloting and data collection activities are **planned** and will proceed in the following sequence:
+The approved proposal specified the following sequence of instrument development, piloting, and data collection (see the status table above and `analysis/analysis-plan.md` for actual execution details):
 
 1. **Instrument Development and Adaptation:**
    * *Anonymous Structured Questionnaire (Developers):* Using simple multiple-choice and 5-point Likert-scale items adapted from prior Shadow IT and workaround research (Alter, 2014; Haag et al., 2019), the survey will measure seven constructs: (1) AI tool usage and approval status, (2) information-sharing sensitivity (general coding syntax vs. private source code, database schemas, logs containing customer data, and API credentials), (3) level of tool access (web-based chat vs. IDE plugins with file access), (4) AI policy clarity, (5) access to approved AI tools (including purchasing and foreign-exchange/payment barriers), (6) workload pressure and perceived productivity benefits, and (7) risk perceptions and informal safety habits (e.g., removing company names, customer data, or keys before prompting).

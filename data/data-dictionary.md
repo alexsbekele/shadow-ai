@@ -1,32 +1,33 @@
 # Data Dictionary
 
-This document explains the variables and structure of the datasets collected for the Shadow AI research project. 
+This document explains the variables and structure of the datasets collected for the Shadow AI research project.
 
-## 1. Survey Dataset (`processed/survey/survey_cleaned.csv`)
-This dataset contains anonymized responses from software developers. The `respondent_id` (R01, R02, etc.) is used instead of names to ensure anonymity.
+## 1. Survey Dataset (`data/processed/survey/survey_clean.csv`)
+This dataset contains anonymized responses (`n = 14` consenting respondents out of 16 submissions) from software practitioners. The `respondent_id` (`R01`–`R14`) replaces timestamps and consent columns to preserve anonymity. The raw Google Forms export (16 submissions, containing no names, emails, or employer identifiers) is archived at `data/raw/survey/google-forms-export.xlsx`.
 
-| Column Name | Question | Data Type / Values |
+| Column Name | Question | Data Type / Observed & Expected Values |
 | :--- | :--- | :--- |
-| `respondent_id` | Anonymized Participant ID | R01, R02, etc. |
-| `Q2` | Current role | Software developer, QA, DevOps, Other |
-| `Q3` | Years of experience | <6 mos, 6 mos-1 yr, 1-2 yrs, 3-5 yrs, 5+ yrs |
-| `Q4` | Organization type | Software company, IT dept, Fintech, Other |
+| `respondent_id` | Anonymized Participant ID | `R01`–`R14` |
+| `Q2` | Current role | Software developer/engineer, QA/test engineer, DevOps engineer, Other technical role |
+| `Q3` | Years of experience | Less than 6 months, 6 months–1 year, 1–2 years, 3–5 years, More than 5 years |
+| `Q4` | Organization type | Software company, Fintech, IT department, Other, Prefer not to say *(1 blank: R03)* |
 | `Q5` | Uses AI for work? | Yes / No |
-| `Q6` | Which tools used (Multiple choice) | AI chat tools, coding assistants, IDE plugins |
-| `Q7` | Main uses of AI (Multiple choice) | Writing code, Debugging, Testing, etc. |
-| `Q8` | Are tools approved? | All approved, Some approved, None, Not sure |
-| `Q9` | Frequency of unapproved use | Never, Occasionally, Sometimes, Often, Always |
-| `Q10` | Info usually shared (Multiple choice)| Coding questions, Source code, DB structures, Logs, PII |
-| `Q11` | Frequency sharing confidential info | Never, Rarely, Sometimes, Often, Always |
-| `Q12` | Frequency removing identifying info | Never, Rarely, Sometimes, Often, Always |
-| `Q13` | Main access method | Website, AI assistant in code editor, Command tool |
-| `Q14-Q18`| Likert scale questions (Agreement) | 1 = Strongly Disagree to 5 = Strongly Agree |
-| `Q19` | Concern level | Not at all, Slightly, Moderately, Very concerned |
-| `Q20` | Action before using AI code | Review & test, Test only, Use without checking |
+| `Q6` | Which tools used (select all) | AI chat tools, AI coding assistants, IDE/editor plugins, Other |
+| `Q7` | Main uses of AI (select all) | Writing code, Debugging, Explaining code, Testing, Documentation, Other |
+| `Q8` | Are tools approved? | All are approved, Some are approved, None are approved, I am not sure |
+| `Q9` | Frequency of unapproved use | Never, Occasionally, Sometimes, Often, Always, Not sure |
+| `Q10` | Info usually shared (select all) | General coding questions, Sample code, Work-related source code, Database structures, Error messages or logs, Customer-related information |
+| `Q11` | Frequency sharing confidential info | Never, Rarely, Sometimes, Often, Always, Not sure |
+| `Q12` | Frequency removing identifying info | Never, Rarely, Sometimes, Often, Always, Not sure |
+| `Q13` | Main access method | Website or browser, AI assistant in a code editor, Plugin with access to project files, Tool that can run commands or perform actions, Not sure |
+| `Q14–Q18` | Workplace conditions (5-point Likert) | Strongly disagree, Disagree, Neutral, Agree, Strongly agree *(coded 1–5 in analysis)* |
+| `Q19` | Concern level | Not concerned, Slightly concerned, Moderately concerned, Very concerned, Extremely concerned |
+| `Q20` | Action before using AI code | Review it, Test it, Review it and test it, Use it without checking, I do not use AI-generated code |
+| `Q21` | Open recommendations (optional) | Free text *(0 responses)* |
 
-## 2. Interview Dataset (`processed/interviews/`)
-This dataset contains anonymized notes from interviews with IT managers and team leads. 
-*   **P01:** Senior Engineering Lead (Fintech Startup)
-*   **P02:** IT Security Manager (Software Services)
-*   **P03:** IT Manager (Commercial Bank)
-*   *Note: All names and specific company names were removed to protect participant confidentiality.*
+## 2. Interview Dataset (`data/raw/interviews/`)
+This dataset contains anonymized interviewer notes (`PO1.pdf`–`PO3.pdf`) from semi-structured interviews with technology leaders (coded `P01`–`P03` in `analysis/interview_codebook.md` and `analysis/interview_coding_matrix.md`):
+* **P01 (`PO1.pdf`):** Senior Engineering Lead, Local Fintech Startup (December 8, 2026)
+* **P02 (`PO2.pdf`):** IT Security Manager, Mid-sized Software Services Company (December 11, 2026)
+* **P03 (`PO3.pdf`):** IT Manager, Digital Division of a Commercial Bank (December 10, 2026)
+* *Note: All personal names and specific organization names were omitted to protect participant confidentiality.*

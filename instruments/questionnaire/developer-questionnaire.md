@@ -289,9 +289,9 @@ The approved draft measured several constructs that the shorter Google Form does
 
 ---
 
-## Validation and Pre-Testing Notes
+## Validation and Deployment Notes
 
-This instrument has **not** been piloted, validated, or administered. Before full data collection (n = 25–35):
+This questionnaire was administered via Google Forms (`n = 16` submissions, `n = 14` consenting respondents analyzed). It was **not** formally pre-tested in the pilot study, and the pre-deployment `Revision Notes` and optional `Appendix` items (`X1`–`X6`) above were not incorporated into the deployed form (see `analysis/analysis-plan.md` Declarations D2–D6 and D11 for resulting analytical adjustments):
 
 1. **Peer pilot (3–5 peers):** check wording, skip logic (`Q1`, `Q5`), local terminology (e.g., "plugin", "logs", "customer-related information"), and completion time (target 10–15 minutes).
 2. **Experience cutoff:** finalize whether `Q3` "6–11 months" is included (6- vs. 12-month threshold) and configure screen-out accordingly.
@@ -303,12 +303,12 @@ This instrument has **not** been piloted, validated, or administered. Before ful
 
 ## References (APA 7th Edition)
 
-* Alter, S. (2014). Theory of workarounds. *Communications of the Association for Information Systems*, *34*(1), 1041–1066.
-* Berente, N., Gu, B., Recker, J., & Santhanam, R. (2021). Managing artificial intelligence. *MIS Quarterly*, *45*(3), 1433–1450.
-* Ferede, T., et al. (2026). *(As cited in the approved research proposal regarding AI adoption, infrastructure, and institutional policy gaps in Ethiopia).* **[Complete author list and source details from the proposal.]**
-* Ferneley, E. H., & Sobreperez, P. (2006). Resist, comply or workaround? An examination of different facets of user engagement with information systems. *European Journal of Information Systems*, *15*(4), 345–356.
-* Haag, S., & Eckhardt, A. (2017). Shadow IT. *Business & Information Systems Engineering*, *59*(6), 469–473.
-* Haag, S., Eckhardt, A., & Bozoyan, C. (2019). Are shadow system users the better IS users? Insights of a lab experiment. *(As cited in approved proposal.)* **[Verify year and venue before submission; the draft left the venue unresolved.]**
-* Pearce, H., Ahmad, B., Tan, B., Dolan-Gavitt, B., & Karri, R. (2022). Asleep at the keyboard? Assessing the security of GitHub Copilot's code contributions. *2022 IEEE Symposium on Security and Privacy (SP)*, 754–768.
-* Perry, N., Srivastava, M., Kumar, D., & Boneh, D. (2023). Do users write more insecure code with AI assistants? *Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security (CCS)*, 2785–2799.
-* Shunmugasundaram, et al. (2026). *(As cited in the approved research proposal regarding Shadow AI definitions, outgoing data leaks, and autonomous coding tools).* **[Complete author list and source details from the proposal.]**
+* Alter, S. (2014). Theory of workarounds. *Communications of the Association for Information Systems*, *34*, Article 55, 1041–1066. https://doi.org/10.17705/1CAIS.03455
+* Berente, N., Gu, B., Recker, J., & Santhanam, R. (2021). Managing artificial intelligence. *MIS Quarterly*, *45*(3), 1433–1450. https://doi.org/10.25300/MISQ/2021/16274
+* Ferede, D. M., Shin, S. I., Thomas, D., Hailemariam, G., & Negash, S. (2026). AI in Ethiopia: Progress analysis technique and recommendations for implementing sustainable development. *Communications of the Association for Information Systems*, *58*, 1289–1319. https://doi.org/10.17705/1CAIS.05857
+* Ferneley, E. H., & Sobreperez, P. (2006). Resist, comply or workaround? An examination of different facets of user engagement with information systems. *European Journal of Information Systems*, *15*(4), 345–356. https://doi.org/10.1057/palgrave.ejis.3000629
+* Haag, S., & Eckhardt, A. (2017). Shadow IT. *Business & Information Systems Engineering*, *59*(6), 469–473. https://doi.org/10.1007/s12599-017-0497-x
+* Haag, S., Eckhardt, A., & Schwarz, A. (2019). The acceptance of justifications among shadow IT users and nonusers—An empirical analysis. *Information & Management*, *56*(5), 731–741. https://doi.org/10.1016/j.im.2018.11.006
+* Pearce, H., Ahmad, B., Tan, B., Dolan-Gavitt, B., & Karri, R. (2022). Asleep at the keyboard? Assessing the security of GitHub Copilot's code contributions. In *2022 IEEE Symposium on Security and Privacy (SP)* (pp. 754–768). IEEE. https://doi.org/10.1109/SP46214.2022.9833571
+* Perry, N., Srivastava, M., Kumar, D., & Boneh, D. (2023). Do users write more insecure code with AI assistants? In *Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security* (pp. 2785–2799). ACM. https://doi.org/10.1145/3576915.3623157
+* Shunmugasundaram, M., Gangadharan, S., Dave, R., Kala, S., & Michael, O. P. (2026). Shadow AI as the new Shadow IT: Governance blind spots in autonomous enterprise systems. *EDPACS*. Advance online publication. https://doi.org/10.1080/07366981.2026.2679653

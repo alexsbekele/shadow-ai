@@ -6,6 +6,7 @@
 | `questionnaire/developer-questionnaire2.pdf` | PDF export of the Google Form |
 | `questionnaire/google-form-link.md` | Link to the live form |
 | `interview-guide/management-interview-guide.md` | Final management interview guide (7 questions + closing) |
+| `interview-guide/management-interview-guide.pdf` | PDF export of the management interview guide |
 | `instrument-sources.md` | Sources each item set was adapted from (APA 7) |
 
 ## The two instruments
@@ -41,18 +42,17 @@ Each instrument file ends with its full item-to-research-question mapping. The q
 | v0.1 | Initial drafts of both instruments |
 | v0.2 | Simplified wording: 21-item Google Form, 7-question interview guide |
 | v1.0 | Final markdown aligned with the form and PDF guide; skip logic, coding guide, and mapping added |
-| v1.1 | *(Pending)* Changes after the pilot, see `/pilot-study/` |
+| v1.1 | Piloted the management interview guide (Dec 10, 2026; 3 peer proxies) and added clarifying probes to Q3 and Q4; see `../pilot-study/pilot-study-summary.md` |
 
 ## Keeping instruments and analysis in sync
 
 `analysis/survey_analysis.py` reads the Google Form export, so it depends on the exact answer labels. If a label changes in the form (for example the Q3 experience bands or the Q9 frequency scale), update the script's coding in the same commit or note the change in the version log.
 
-## Open items
+## Deployment Notes
 
-- [ ] Confirm the 6- vs. 12-month experience cutoff (questionnaire Q3)
-- [ ] Apply the corrections in the questionnaire's *Revision Notes* to the live form
-- [ ] Decide whether to add the optional items in the questionnaire appendix
-- [ ] Verify the references flagged in `instrument-sources.md`
+* The Developer Questionnaire was deployed via Google Forms (`n = 16` submissions, `n = 14` consenting) without an automated 6- vs. 12-month experience cutoff (`Q3`) and without the optional Appendix items (`X1`–`X6`) or pre-deployment `Revision Notes` edits; all resulting analytical adjustments are documented in [analysis/analysis-plan.md](../analysis/analysis-plan.md).
+* The Management Interview Guide was pilot-tested on December 10, 2026 (`pilot-study/pilot-study-summary.md`) and administered to `n = 3` technology leaders (`P01`–`P03`, files `data/raw/interviews/PO1.pdf`–`PO3.pdf`).
+* All instrument references are verified and maintained in [references/references.md](../references/references.md).
 
 ## Ethics
 

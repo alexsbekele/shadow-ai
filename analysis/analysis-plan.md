@@ -4,7 +4,7 @@
 > This document keeps the analysis plan from the approved proposal and records what was actually done with the
 > collected data. Where the plan and the data differ, a numbered **DECLARATION** explains the difference.
 > Sources: approved research proposal, research implementation plan, the questionnaire as deployed (Google Form,
-> items 1-21), the interview guide as used (7 questions), `data/survey_clean.csv`, and the three interview notes (P01-P03).
+> items 1-21), the interview guide as used (7 questions), `data/processed/survey/survey_clean.csv`, and the three interview notes (P01-P03).
 > Quantitative analysis was run in **Python** (pandas, scipy) with `analysis/survey_analysis.py`.
  
 ## Overview
@@ -16,8 +16,6 @@
 | Design | Descriptive mixed methods, concurrent, integrated in a comparison table | Same |
  
 ## Declarations (deviations from the plan)
- 
-Each declaration is repeated where it applies. Delete any that your team decides are not needed.
  
 | # | Declaration |
 |---|---|
@@ -34,7 +32,7 @@ Each declaration is repeated where it applies. Delete any that your team decides
 | D11 | **Skip logic.** The form had no skip logic, so there are no structural skips. The only blank among consenting respondents is Q4 (one respondent). Q21 (optional open-ended) received no responses. |
 | D12 | **Multiple testing.** Ten Spearman tests were run with no correction. Results are exploratory. |
 | D13 | **References.** Links to local-only files and absolute computer paths were removed so the document works for anyone who opens the repository. |
-| D14 | **AI assistance.** Generative AI helped with the analysis script, tables, coding suggestions, and wording. The group checked the outputs against `data/survey_clean.csv` and the interview notes. |
+| D14 | **AI assistance.** Generative AI helped with the analysis script, tables, coding suggestions, and wording. The group checked the outputs against `data/processed/survey/survey_clean.csv` and the interview notes. |
  
 ## Variable map: plan codes to deployed items
  
@@ -71,10 +69,10 @@ Each declaration is repeated where it applies. Delete any that your team decides
 * **What was done:**
   1. Raw Google Form export: 16 submissions. The 2 with Q1 = "No" were excluded (n = 14). The raw file is kept locally and is not in the repository.
   2. No eligibility screening was available (D3). No names, emails, employer names, credentials, or source code are in the data.
-  3. Timestamp and consent columns were removed and respondents coded R01-R14 (D10), producing `data/survey_clean.csv`.
+  3. Timestamp and consent columns were removed and respondents coded R01-R14 (D10), producing `data/processed/survey/survey_clean.csv`.
   4. Agreement items were coded 1-5. Frequency items were coded never = 1, rarely = 2, sometimes = 3 (no "often" or "always" answers occurred on Q11). "Not sure" was treated as missing. Multi-select items were split on ";" (D5, D11).
   5. Interview notes were coded P01-P03 and kept at role and sector level only (D9).
-* **Output:** `data/survey_clean.csv`, `analysis/analysis_log.md`.
+* **Output:** `data/processed/survey/survey_clean.csv`, `analysis/analysis_log.md`.
  
 ## 2. Descriptive Statistics (RQ1, developer-side RQ3)
  

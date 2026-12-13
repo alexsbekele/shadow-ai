@@ -2,17 +2,17 @@
 
 **Project:** Shadow AI in Software Development: Organizational Governance and Developer Workarounds in Addis Ababa  
 **Instruments Covered:**
-* Developer Questionnaire ([developer-questionnaire.md](file:///c:/Users/lilpa/Documents/shadow-ai/instruments/developer-questionnaire.md))
-* Management Semi-Structured Interview Guide ([management-interview-guide.md](file:///c:/Users/lilpa/Documents/shadow-ai/instruments/management-interview-guide.md))
+* Developer Questionnaire ([developer-questionnaire.md](../instruments/questionnaire/developer-questionnaire.md))
+* Management Semi-Structured Interview Guide ([management-interview-guide.md](../instruments/interview-guide/management-interview-guide.md))
 
 **Target Pilot Sample:** 3–5 peers (convenience peer sampling)  
-**Status:** Planned — Pre-testing protocol ready; no pilot feedback recorded in [revision-log.md](file:///c:/Users/lilpa/Documents/shadow-ai/pilot-study/revision-log.md) yet.
+**Status:** Protocol Executed for Management Interview Guide (December 10, 2026; 3 peer proxies, see [pilot-study-summary.md](pilot-study-summary.md) and [revision-log.md](revision-log.md)). *Note: This protocol was drafted against the initial v0.1 instrument item codes (`Q0`, `S1–S5`, `B–H`, and interview `Q1–Q10`) prior to streamlining to the final v1.0 numbering (`Q1–Q21` and `Q1–Q7`). The Developer Questionnaire was not formally piloted.*
 
 ---
 
 ## 1. Purpose and Scope
 
-Before launching full-scale data collection (`n` = 25–35 software developers; `n` = 4–6 team leads or IT/security managers), both draft instruments will be pre-tested with **3 to 5 peers** in accordance with the [Research Implementation Plan](file:///c:/Users/lilpa/Documents/shadow-ai/proposal/research-implementation-plan.md).
+Before launching full-scale data collection (`n` = 25–35 software developers; `n` = 4–6 team leads or IT/security managers), both draft instruments were planned to be pre-tested with **3 to 5 peers** in accordance with the [Research Implementation Plan](../proposal/research-implementation-plan.md).
 
 The pilot study is designed to verify instrument quality, clarity, timing, and ethical comfort—not to generate empirical findings. **Pilot responses will not be merged into the final study dataset.**
 
@@ -26,7 +26,7 @@ The pilot study is designed to verify instrument quality, clarity, timing, and e
 * **Informed Consent and Anonymity:**
   * Explain at the start that participation is voluntary and solely for evaluating the research instruments.
   * Reinforce the **data-minimization rule**: pilot participants must **not** share real source code, API keys, passwords, credentials, customer data, or confidential employer information during testing or debriefing.
-  * Assign each session a neutral identifier (`PILOT-01` through `PILOT-05`) in [feedback-checklist.md](file:///c:/Users/lilpa/Documents/shadow-ai/pilot-study/feedback-checklist.md) without recording personal names or organizations.
+  * Assign each session a neutral identifier (`PILOT-01` through `PILOT-05`) in [feedback-checklist.md](feedback-checklist.md) without recording personal names or organizations.
 
 ---
 
@@ -38,14 +38,14 @@ Each pilot session follows four steps:
    * Explain the goal of the pilot (testing wording, timing, flow, and comfort—not evaluating the participant's personal coding habits).
    * Ask the participant to note any confusing words, awkward response options, or uncomfortable items as they go.
 2. **Timed Developer Questionnaire Run-Through (Target: 10–15 minutes):**
-   * Have the peer complete [developer-questionnaire.md](file:///c:/Users/lilpa/Documents/shadow-ai/instruments/developer-questionnaire.md) independently from `Q0` through `H6` without interruption.
+   * Have the peer complete [developer-questionnaire.md](../instruments/questionnaire/developer-questionnaire.md) independently from `Q0` through `H6` without interruption.
    * Record exact start and end times, and note any points where the peer pauses, re-reads, or asks for clarification.
 3. **Mock Management Interview Run-Through (Target: 20–30 minutes):**
-   * Conduct a timed mock interview using [management-interview-guide.md](file:///c:/Users/lilpa/Documents/shadow-ai/instruments/management-interview-guide.md) from the Consent Script through `Q10`, including core follow-up probes.
+   * Conduct a timed mock interview using [management-interview-guide.md](../instruments/interview-guide/management-interview-guide.md) from the Consent Script through `Q10`, including core follow-up probes.
    * Test role-based tailoring (e.g., skipping or adapting `Q7b` on NBE Directive No. SBB/83/2022 for non-fintech roles).
 4. **Structured Debriefing & Logging (10–15 minutes):**
-   * Walk through the six assessment dimensions using [feedback-checklist.md](file:///c:/Users/lilpa/Documents/shadow-ai/pilot-study/feedback-checklist.md).
-   * After all 3–5 pilot sessions are complete, consolidate actionable findings and document any instrument edits in [revision-log.md](file:///c:/Users/lilpa/Documents/shadow-ai/pilot-study/revision-log.md).
+   * Walk through the six assessment dimensions using [feedback-checklist.md](feedback-checklist.md).
+   * After all 3–5 pilot sessions are complete, consolidate actionable findings and document any instrument edits in [revision-log.md](revision-log.md).
 
 ---
 
@@ -101,7 +101,7 @@ The 3–5 peer pilot will systematically evaluate the following six areas:
   * Evaluate whether the informed-consent script, anonymity pledge, and neutral wording are sufficient to make respondents feel safe answering honestly.
 
 ### 4.6 Interview Question Flow
-* **What is assessed:** Whether the [management-interview-guide.md](file:///c:/Users/lilpa/Documents/shadow-ai/instruments/management-interview-guide.md) progresses naturally, maintains engagement, and fits within the **20–30 minute** target duration.
+* **What is assessed:** Whether the [management-interview-guide.md](../instruments/interview-guide/management-interview-guide.md) progresses naturally, maintains engagement, and fits within the **20–30 minute** target duration.
 * **How it is assessed:**
   * Evaluate transitions across the 5 sections (Role Context -> Policy Clarity -> Tool Access & FX Barriers -> Security Risks & Compliance -> Formal/Informal Safeguards -> Closing).
   * Check whether any follow-up probe feels repetitive (e.g., overlaps with an earlier answer) or too narrow/broad (such as `Q2b` monitoring methods or `Q3c` policy perception vs. reality).
@@ -112,7 +112,7 @@ The 3–5 peer pilot will systematically evaluate the following six areas:
 ## 5. Readiness Criteria Before Main Data Collection
 
 The instruments will be considered ready for full deployment (`n` = 25–35 survey; `n` = 4–6 interviews) once:
-1. All 3–5 peer pilot sessions are completed and logged in [feedback-checklist.md](file:///c:/Users/lilpa/Documents/shadow-ai/pilot-study/feedback-checklist.md).
+1. All 3–5 peer pilot sessions are completed and logged in [feedback-checklist.md](feedback-checklist.md).
 2. Median questionnaire completion time is within **10–15 minutes** and mock interview duration is within **20–30 minutes**.
-3. All clarity, terminology, response-option, skip-logic, and sensitivity issues identified in the pilot are resolved and recorded in [revision-log.md](file:///c:/Users/lilpa/Documents/shadow-ai/pilot-study/revision-log.md).
-4. The `S3` experience eligibility threshold (6 vs. 12 months) is finalized in [developer-questionnaire.md](file:///c:/Users/lilpa/Documents/shadow-ai/instruments/developer-questionnaire.md).
+3. All clarity, terminology, response-option, skip-logic, and sensitivity issues identified in the pilot are resolved and recorded in [revision-log.md](revision-log.md).
+4. The `S3` experience eligibility threshold (6 vs. 12 months) is finalized in [developer-questionnaire.md](../instruments/questionnaire/developer-questionnaire.md).

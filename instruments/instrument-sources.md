@@ -41,20 +41,20 @@ The assignment asks for instruments adapted from previous research with proper c
 | Document | Used in | Note |
 |---|---|---|
 | Personal Data Protection Proclamation No. 1321/2024 | Q4 probe | Cross-border transfer and customer data |
-| Critical Infrastructure Cybersecurity Protection Proclamation No. 1426/2026 | Q4 probe | **Verify title, number, date** |
-| NBE Directive No. SBB/83/2022 | Q4 probe (banking/fintech only) | **Verify full title** |
+| Critical Infrastructure Cybersecurity Protection Proclamation No. 1426/2026 | Q4 probe | Cybersecurity compliance and software security rules |
+| NBE Directive No. SBB/83/2022 | Q4 probe (banking/fintech only) | Requirements for Information Technology (IT) Management of Banks |
 
 ## References (APA 7th edition)
 
-- Alter, S. (2014). Theory of workarounds. *Communications of the Association for Information Systems*, *34*(1), 1041–1066.
-- Berente, N., Gu, B., Recker, J., & Santhanam, R. (2021). Managing artificial intelligence. *MIS Quarterly*, *45*(3), 1433–1450.
-- Federal Democratic Republic of Ethiopia. (2024). *Personal Data Protection Proclamation No. 1321/2024*.
-- Federal Democratic Republic of Ethiopia. (2026). *Critical Infrastructure Cybersecurity Protection Proclamation No. 1426/2026*. **[Verify]**
-- Ferede, T., et al. (2026). *(As cited in the approved proposal.)* **[Complete from proposal]**
-- Ferneley, E. H., & Sobreperez, P. (2006). Resist, comply or workaround? An examination of different facets of user engagement with information systems. *European Journal of Information Systems*, *15*(4), 345–356.
-- Haag, S., & Eckhardt, A. (2017). Shadow IT. *Business & Information Systems Engineering*, *59*(6), 469–473.
-- Haag, S., Eckhardt, A., & Bozoyan, C. (2019). Are shadow system users the better IS users? Insights of a lab experiment. *(As cited in the approved proposal.)* **[Verify year and venue]**
-- National Bank of Ethiopia. (2022). *Directive No. SBB/83/2022*. **[Verify full title]**
-- Pearce, H., Ahmad, B., Tan, B., Dolan-Gavitt, B., & Karri, R. (2022). Asleep at the keyboard? Assessing the security of GitHub Copilot's code contributions. *2022 IEEE Symposium on Security and Privacy (SP)*, 754–768.
-- Perry, N., Srivastava, M., Kumar, D., & Boneh, D. (2023). Do users write more insecure code with AI assistants? *Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security (CCS)*, 2785–2799.
-- Shunmugasundaram, et al. (2026). *(As cited in the approved proposal.)* **[Complete from proposal]**
+- Alter, S. (2014). Theory of workarounds. *Communications of the Association for Information Systems*, *34*, Article 55, 1041–1066. https://doi.org/10.17705/1CAIS.03455
+- Berente, N., Gu, B., Recker, J., & Santhanam, R. (2021). Managing artificial intelligence. *MIS Quarterly*, *45*(3), 1433–1450. https://doi.org/10.25300/MISQ/2021/16274
+- Federal Democratic Republic of Ethiopia. (2024). *Personal Data Protection Proclamation No. 1321/2024*. Federal Negarit Gazette.
+- Federal Democratic Republic of Ethiopia. (2026). *Critical Infrastructure Cybersecurity Protection Proclamation No. 1426/2026*. Federal Negarit Gazette.
+- Ferede, D. M., Shin, S. I., Thomas, D., Hailemariam, G., & Negash, S. (2026). AI in Ethiopia: Progress analysis technique and recommendations for implementing sustainable development. *Communications of the Association for Information Systems*, *58*, 1289–1319. https://doi.org/10.17705/1CAIS.05857
+- Ferneley, E. H., & Sobreperez, P. (2006). Resist, comply or workaround? An examination of different facets of user engagement with information systems. *European Journal of Information Systems*, *15*(4), 345–356. https://doi.org/10.1057/palgrave.ejis.3000629
+- Haag, S., & Eckhardt, A. (2017). Shadow IT. *Business & Information Systems Engineering*, *59*(6), 469–473. https://doi.org/10.1007/s12599-017-0497-x
+- Haag, S., Eckhardt, A., & Schwarz, A. (2019). The acceptance of justifications among shadow IT users and nonusers—An empirical analysis. *Information & Management*, *56*(5), 731–741. https://doi.org/10.1016/j.im.2018.11.006
+- National Bank of Ethiopia. (2022). *Requirements for Information Technology (IT) Management of Banks Directive No. SBB/83/2022*. National Bank of Ethiopia.
+- Pearce, H., Ahmad, B., Tan, B., Dolan-Gavitt, B., & Karri, R. (2022). Asleep at the keyboard? Assessing the security of GitHub Copilot's code contributions. In *2022 IEEE Symposium on Security and Privacy (SP)* (pp. 754–768). IEEE. https://doi.org/10.1109/SP46214.2022.9833571
+- Perry, N., Srivastava, M., Kumar, D., & Boneh, D. (2023). Do users write more insecure code with AI assistants? In *Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security* (pp. 2785–2799). ACM. https://doi.org/10.1145/3576915.3623157
+- Shunmugasundaram, M., Gangadharan, S., Dave, R., Kala, S., & Michael, O. P. (2026). Shadow AI as the new Shadow IT: Governance blind spots in autonomous enterprise systems. *EDPACS*. Advance online publication. https://doi.org/10.1080/07366981.2026.2679653

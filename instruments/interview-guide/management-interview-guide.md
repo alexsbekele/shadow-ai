@@ -245,9 +245,9 @@ This interview explores how organizations guide the use of AI tools in software 
 
 ---
 
-## Validation and Pre-Testing Notes
+## Validation and Administration Notes
 
-This guide has **not** been piloted, validated, or administered. Before conducting interviews (n = 4–6):
+This guide was pilot-tested on December 10, 2026 with three senior software engineering students acting as manager proxies (18 minutes; revisions to Q3 and Q4 logged in `pilot-study/pilot-study-summary.md` and `pilot-study/revision-log.md`) and administered to `n = 3` technology leaders (`P01`–`P03`, December 8, 10, and 11, 2026; see `data/raw/interviews/PO1.pdf`–`PO3.pdf`). Original pre-administration checks:
 
 1. **Timing and flow check:** run a mock interview to confirm that all seven questions and priority probes fit within 20–30 minutes. Adjust the time plan if needed.
 2. **Terminology and sensitivity check:** confirm that FX/payment-card probes (`Q2`), monitoring probes (`Q3`), and customer PII examples (`Q4`) are clear and do not cause reluctance.
@@ -259,15 +259,15 @@ This guide has **not** been piloted, validated, or administered. Before conducti
 
 ## References (APA 7th Edition)
 
-* Alter, S. (2014). Theory of workarounds. *Communications of the Association for Information Systems*, *34*(1), 1041–1066.
-* Berente, N., Gu, B., Recker, J., & Santhanam, R. (2021). Managing artificial intelligence. *MIS Quarterly*, *45*(3), 1433–1450.
-* Federal Democratic Republic of Ethiopia [FDRE]. (2024). *Personal Data Protection Proclamation No. 1321/2024*.
-* Federal Democratic Republic of Ethiopia [FDRE]. (2026). *Critical Infrastructure Cybersecurity Protection Proclamation No. 1426/2026*. **[Verify title, number, and date.]**
-* Ferede, T., et al. (2026). *(As cited in the approved research proposal regarding AI adoption, infrastructure, and institutional policy gaps in Ethiopia).* **[Complete author list and source details from the proposal.]**
-* Ferneley, E. H., & Sobreperez, P. (2006). Resist, comply or workaround? An examination of different facets of user engagement with information systems. *European Journal of Information Systems*, *15*(4), 345–356.
-* Haag, S., & Eckhardt, A. (2017). Shadow IT. *Business & Information Systems Engineering*, *59*(6), 469–473.
-* Haag, S., Eckhardt, A., & Bozoyan, C. (2019). Are shadow system users the better IS users? Insights of a lab experiment. *(As cited in approved proposal.)* **[Verify year and venue before submission; the draft left the venue unresolved.]**
-* National Bank of Ethiopia [NBE]. (2022). *Directive No. SBB/83/2022*. **[Verify full directive title.]**
-* Pearce, H., Ahmad, B., Tan, B., Dolan-Gavitt, B., & Karri, R. (2022). Asleep at the keyboard? Assessing the security of GitHub Copilot's code contributions. *2022 IEEE Symposium on Security and Privacy (SP)*, 754–768.
-* Perry, N., Srivastava, M., Kumar, D., & Boneh, D. (2023). Do users write more insecure code with AI assistants? *Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security (CCS)*, 2785–2799.
-* Shunmugasundaram, et al. (2026). *(As cited in the approved research proposal regarding Shadow AI definitions, outgoing data leaks, and autonomous coding tools).* **[Complete author list and source details from the proposal.]**
+* Alter, S. (2014). Theory of workarounds. *Communications of the Association for Information Systems*, *34*, Article 55, 1041–1066. https://doi.org/10.17705/1CAIS.03455
+* Berente, N., Gu, B., Recker, J., & Santhanam, R. (2021). Managing artificial intelligence. *MIS Quarterly*, *45*(3), 1433–1450. https://doi.org/10.25300/MISQ/2021/16274
+* Federal Democratic Republic of Ethiopia [FDRE]. (2024). *Personal Data Protection Proclamation No. 1321/2024*. Federal Negarit Gazette.
+* Federal Democratic Republic of Ethiopia [FDRE]. (2026). *Critical Infrastructure Cybersecurity Protection Proclamation No. 1426/2026*. Federal Negarit Gazette.
+* Ferede, D. M., Shin, S. I., Thomas, D., Hailemariam, G., & Negash, S. (2026). AI in Ethiopia: Progress analysis technique and recommendations for implementing sustainable development. *Communications of the Association for Information Systems*, *58*, 1289–1319. https://doi.org/10.17705/1CAIS.05857
+* Ferneley, E. H., & Sobreperez, P. (2006). Resist, comply or workaround? An examination of different facets of user engagement with information systems. *European Journal of Information Systems*, *15*(4), 345–356. https://doi.org/10.1057/palgrave.ejis.3000629
+* Haag, S., & Eckhardt, A. (2017). Shadow IT. *Business & Information Systems Engineering*, *59*(6), 469–473. https://doi.org/10.1007/s12599-017-0497-x
+* Haag, S., Eckhardt, A., & Schwarz, A. (2019). The acceptance of justifications among shadow IT users and nonusers—An empirical analysis. *Information & Management*, *56*(5), 731–741. https://doi.org/10.1016/j.im.2018.11.006
+* National Bank of Ethiopia [NBE]. (2022). *Requirements for Information Technology (IT) Management of Banks Directive No. SBB/83/2022*. National Bank of Ethiopia.
+* Pearce, H., Ahmad, B., Tan, B., Dolan-Gavitt, B., & Karri, R. (2022). Asleep at the keyboard? Assessing the security of GitHub Copilot's code contributions. In *2022 IEEE Symposium on Security and Privacy (SP)* (pp. 754–768). IEEE. https://doi.org/10.1109/SP46214.2022.9833571
+* Perry, N., Srivastava, M., Kumar, D., & Boneh, D. (2023). Do users write more insecure code with AI assistants? In *Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security* (pp. 2785–2799). ACM. https://doi.org/10.1145/3576915.3623157
+* Shunmugasundaram, M., Gangadharan, S., Dave, R., Kala, S., & Michael, O. P. (2026). Shadow AI as the new Shadow IT: Governance blind spots in autonomous enterprise systems. *EDPACS*. Advance online publication. https://doi.org/10.1080/07366981.2026.2679653

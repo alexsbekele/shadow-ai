@@ -1,6 +1,6 @@
 # Survey results tables (n = 14 consenting respondents)
 
-Source: `data/survey_clean.csv`, produced by `analysis/survey_analysis.py`.
+Source: `data/processed/survey/survey_clean.csv`, produced by `analysis/survey_analysis.py`.
 Form submissions: 16. Two respondents answered "No" to consent and were excluded. n = 14.
 Q4 (organization type) has 13 valid answers (one blank). Q11 "Not sure" is missing in correlations (n = 13).
 

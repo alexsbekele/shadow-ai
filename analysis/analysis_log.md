@@ -2,7 +2,7 @@
 
 1. Raw export: 16 form submissions (kept locally, not committed).
 2. Excluded 2 submissions with consent = "No". Analyzed n = 14.
-3. Anonymized: removed Timestamp and consent columns, added IDs R01-R14 -> `data/survey_clean.csv`.
+3. Anonymized: removed Timestamp and consent columns, added IDs R01-R14 -> `data/processed/survey/survey_clean.csv`.
 4. Q4 has one blank (R03); Q21 (optional open-ended) has no responses.
 5. Frequencies and percentages for single-choice items; multi-select items split on ";".
 6. Recoded: agreement scales 1-5; frequency scale never=1, rarely=2, sometimes=3 (no "often/always" occurred); "Not sure" = missing.

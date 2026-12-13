@@ -5,7 +5,7 @@ Run from the repository root:
     python analysis/survey_analysis.py data/survey_raw_DO_NOT_COMMIT.csv
 
 Inputs : raw Google Form export (CSV). Keep the raw file OUT of GitHub.
-Outputs: data/survey_clean.csv                 (anonymized, consent = Yes only)
+Outputs: data/processed/survey/survey_clean.csv  (anonymized, consent = Yes only)
          analysis/results_frequencies.csv      (single-choice and Likert items)
          analysis/results_multiselect.csv      (select-all-that-apply items)
          analysis/results_spearman.csv         (RQ2 correlations)
@@ -33,7 +33,7 @@ print(f"Analyzed respondents (consent = Yes): n = {len(df)}")
 # Anonymize: drop timestamp and consent column, add respondent IDs
 clean = df.drop(columns=[raw.columns[0], q(1, raw)])
 clean.insert(0, "respondent_id", [f"R{i+1:02d}" for i in range(len(clean))])
-clean.to_csv("data/survey_clean.csv", index=False)
+clean.to_csv("data/processed/survey/survey_clean.csv", index=False)
 
 # ------------------------------------------------- 2. FREQUENCIES (single)
 single_items = [2, 3, 4, 5, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]

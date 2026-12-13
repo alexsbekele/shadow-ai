@@ -1,10 +1,10 @@
 # Pilot Study Feedback Checklist
 
 **Project:** Shadow AI in Software Development: Organizational Governance and Developer Workarounds in Addis Ababa  
-**Purpose:** Structured evaluation form to be completed for each of the **3–5 peer pilot sessions** following [pilot-protocol.md](file:///c:/Users/lilpa/Documents/shadow-ai/pilot-study/pilot-protocol.md).  
+**Purpose:** Structured evaluation template for the **3–5 peer pilot sessions** following [pilot-protocol.md](pilot-protocol.md). *(Note: Item codes below reflect the v0.1 draft numbering prior to streamlining to `Q1–Q21` and `Q1–Q7`; see [pilot-study-summary.md](pilot-study-summary.md) for the completed interview guide pilot.)*  
 **Instruments Evaluated:**
-* [developer-questionnaire.md](file:///c:/Users/lilpa/Documents/shadow-ai/instruments/developer-questionnaire.md) (Target: 10–15 minutes)
-* [management-interview-guide.md](file:///c:/Users/lilpa/Documents/shadow-ai/instruments/management-interview-guide.md) (Target: 20–30 minutes)
+* [developer-questionnaire.md](../instruments/questionnaire/developer-questionnaire.md) (Target: 10–15 minutes)
+* [management-interview-guide.md](../instruments/interview-guide/management-interview-guide.md) (Target: 20–30 minutes)
 
 > **Reminder:** Do **not** record participant names, employer names, actual source code, credentials, or customer data on this checklist. Use neutral session IDs (`PILOT-01` to `PILOT-05`) only.
 
@@ -103,7 +103,7 @@ Check whether the peer interpreted each term as intended:
 ## Session Summary & Action Decision
 
 * **Overall Assessment:** [ ] Ready as-is &nbsp;&nbsp; [ ] Minor wording/timing tweaks needed &nbsp;&nbsp; [ ] Major revision required
-* **Priority Action Items for [revision-log.md](file:///c:/Users/lilpa/Documents/shadow-ai/pilot-study/revision-log.md):**
+* **Priority Action Items for [revision-log.md](revision-log.md):**
   1. 
   2. 
   3. 
