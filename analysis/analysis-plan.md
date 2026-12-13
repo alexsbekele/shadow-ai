@@ -1,152 +1,132 @@
-# Planned Data Analysis Plan
-
-> **Status: PLANNED (Pre-Data-Collection)**  
-> All analytical procedures, variables, and expected outputs in this document are **planned** and based strictly on the approved research proposal ([Shadow_AI_Approved_Proposal.pdf](file:///c:/Users/lilpa/Documents/shadow-ai/proposal/Shadow_AI_Approved_Proposal.pdf)), the [research-implementation-plan.md](file:///c:/Users/lilpa/Documents/shadow-ai/proposal/research-implementation-plan.md), [.local/context/research-questions.md](file:///c:/Users/lilpa/Documents/shadow-ai/.local/context/research-questions.md), [.local/context/methodology-decisions.md](file:///c:/Users/lilpa/Documents/shadow-ai/.local/context/methodology-decisions.md), and the draft instruments ([developer-questionnaire.md](file:///c:/Users/lilpa/Documents/shadow-ai/instruments/developer-questionnaire.md) and [management-interview-guide.md](file:///c:/Users/lilpa/Documents/shadow-ai/instruments/management-interview-guide.md)). **No empirical data has been analyzed, and no datasets, correlations, statistical significance levels, or qualitative themes are reported here.**
-
----
-
-## Overview of Planned Analytical Architecture
-
-This study uses a **descriptive mixed-methods design** in which quantitative developer survey data (`n` = 25–35 across 3–5 organizations or tech teams in Addis Ababa) and qualitative management interview data (`n` = 4–6 team leads or IT managers, 20–30 minutes each) are collected concurrently, analyzed separately, and integrated in a side-by-side comparison table organized around **RQ1–RQ3**. Quantitative analysis will be executed in **Python**.
-
----
-
-## 1. Data Preparation and Anonymization (Planned)
-
-* **Research Question(s) Addressed:** Supports **RQ1, RQ2, and RQ3** (pre-analytical data integrity and ethical compliance).
-* **Required Variables or Evidence:**
-  * Raw exported developer questionnaire responses (`Q0`, `S1`–`S5`, `B1`–`B4`, `C1`–`C3`, `D1`–`D5`, `E1`–`E4`, `F1`–`F5`, `G1`–`G6`, `H1`–`H6`).
-  * Raw management interview notes/audio recordings (`Q1`–`Q10`) and any shared non-confidential company IT/security guidelines.
-* **Intended Analytical Procedure:**
-  1. **Quantitative Screening & Eligibility Verification:**
-     * Retain only records with explicit consent (`Q0 = Yes`) and verified eligibility (`S1 = Yes`, `S2` within target organization types, and `S3` meeting the minimum experience cutoff,  12 months `).
-     * Document counts of screened-out or non-consenting submissions separately without including them in the analytical dataset.
-  2. **Quantitative Anonymization & Data Minimization Check:**
-     * Verify that no personal names, emails, IP addresses, employer names, credentials, or actual source code are present anywhere in the dataset.
-     * Assign sequential anonymous identifiers (`DEV-01` through `DEV-N`).
-  3. **Quantitative Coding & Skip-Logic Validation:**
-     * Verify skip-logic consistency (e.g., respondents selecting `B1 = 1 (Never)` should have `B2–B4`, `C1–C3`, and `D1–D5` coded as structural skips/not applicable rather than `0` or missing).
-     * Numeric-code 5-point Likert items (`1` to `5`) and inspect multi-item subscales (`D2–D5`, `E2–E4`, `F1–F4`, `G1–G3`, `G4–G6`, `H3–H5`) for item directionality (e.g., `F1` measures positive access to approved tools whereas `F2–F4` measure barriers/workarounds) and internal consistency (e.g., Cronbach's alpha) before finalizing composite scoring rules.
-  4. **Qualitative Anonymization & Transcription:**
-     * Assign sequential pseudonyms (`MGR-01` through `MGR-0N`) to interview participants and document identifiers (`DOC-01`, etc.) to any non-confidential IT guidelines.
-     * Transcribe interviews into anonymized text, scrubbing any accidental mentions of personal names, company names, proprietary system names, or credentials. Delete raw audio recordings after anonymized transcription is verified.
-* **Expected Output:**
-  * A cleaned, anonymized quantitative dataset (`DEV-01`..`DEV-N`) with a documented codebook and finalized composite scoring rules.
-  * A set of anonymized management interview transcripts/notes (`MGR-01`..`MGR-0N`) and cataloged secondary policy documents (if obtained).
-
----
-
-## 2. Descriptive Statistics for RQ1 (and Developer-Side RQ3 Context) (Planned)
-
-* **Research Question(s) Addressed:**
-  * **RQ1 (Primary):** *"How do participating software developers in Addis Ababa use unapproved AI coding tools, particularly regarding the sensitivity of the information they share and the level of project access they give these tools?"*
-  * **RQ3 (Developer-Side Context):** Summarizes developer policy awareness, risk perceptions, and informal prompt-cleaning habits for comparison with management accounts.
-* **Required Variables or Evidence:**
-  * **Sample Context:** `S2` (organization category), `S3` (experience level), `S4` (primary development role), `S5` (team size).
-  * **AI Tool Usage & Approval Status:** `B1` (usage frequency), `B2` (tool types used), `B3` (official approval status), `B4` (reasons for unapproved use).
-  * **Level of Tool Access:** `C1` (highest project access granted to unapproved tools), `C2` (web-based chat copy/paste frequency), `C3` (unapproved IDE plugin/CLI agent frequency).
-  * **Information-Sharing Sensitivity:** `D1` (general coding syntax—baseline), `D2` (private source code/business logic), `D3` (database schemas/architecture), `D4` (production logs with customer details), `D5` (API keys/credentials).
-  * **Developer Policy Awareness, Risks & Safety Habits (for RQ3):** `E1`–`E4` (policy existence & clarity), `H1`–`H2` (risk perceptions), `H3`–`H6` (informal prompt-cleaning and code-review habits).
-* **Intended Analytical Procedure:**
-  * Compute **frequencies and percentages** (`n`, `%`) for all categorical and multiple-response items (`S2`–`S5`, `B2`–`B4`, `C1`, `E1`, `F5`).
-  * Compute **frequencies, percentages, means (`M`), and standard deviations (`SD`)** for all 5-point ordinal/Likert items (`B1`, `C2`–`C3`, `D1`–`D5`, `E2`–`E4`, `F1`–`F4`, `G1`–`G6`, `H1`–`H6`).
-  * Contrast baseline general-syntax sharing (`D1`) against sensitive data-sharing items (`D2`–`D5`), and manual web-chat usage (`C2`) against automated IDE/CLI access (`C3`).
-* **Expected Output:**
-  * Sample profile table (`S2`–`S5`).
-  * Summary tables of AI tool usage frequency, tool categories, approval status, and stated reasons for Shadow AI use (`B1`–`B4`).
-  * Distribution of project access levels (`C1`–`C3`) and item-level descriptive profiles (`n`, `%`, `M`, `SD`) for information-sharing sensitivity (`D1`–`D5`), policy awareness (`E1`–`E4`), and informal safety habits (`H1`–`H6`).
-
----
-
-## 3. Spearman Rank Correlation for RQ2 (Planned)
-
-* **Research Question(s) Addressed:**
-  * **RQ2:** *"How do workplace factors—such as AI policy clarity, access to approved AI tools, workload pressure, and perceived productivity benefits—relate to developers’ sharing of sensitive work information with unapproved AI tools?"*
-* **Required Variables or Evidence:**
-  * **Workplace Factors (Predictors):**
-    1. *AI Policy Clarity:* `E2`–`E4` (with `E1` as categorical context).
-    2. *Access to Approved AI Tools:* `F1`–`F4` (accounting for item directionality between `F1` and barrier items `F2`–`F4`; `F5` as categorical context).
-    3. *Workload Pressure:* `G1`–`G3`.
-    4. *Perceived Productivity Benefits:* `G4`–`G6`.
-  * **Outcome Variable:**
-    * *Sensitive Information-Sharing Habits:* `D2`–`D5` (composite score and/or individual sensitive-data items, analyzed separately from the `D1` general-syntax baseline).
-* **Intended Analytical Procedure:**
-  * **Pre-Test Operationalization:** Finalize composite scoring rules (e.g., subscale means/medians after reverse-coding any oppositely worded items and checking internal consistency) prior to running inferential tests.
-  * **Primary Test:** Compute bivariate **Spearman’s rank-order correlation coefficients ($\rho$)** and two-tailed $p$-values between each of the four workplace factors and developers’ sensitive information-sharing habits (`D2`–`D5`). Spearman’s $\rho$ is selected per the approved proposal because Likert/ordinal items and a small sample (`n` = 25–35) do not assume normality or interval-level linearity.
-  * **Conditional / Optional Group Comparisons:** Per the approved proposal (*"alongside simple group comparisons where appropriate"*), if subgroup sizes are sufficient, conduct non-parametric group comparisons (e.g., Mann-Whitney $U$ or Kruskal-Wallis tests across categories such as organization type `S2`, approval status `B3`, or policy existence `E1`). Exact grouping variables will be confirmed only if subgroup counts support meaningful comparison.
-* **Expected Output:**
-  * A Spearman rank correlation matrix reporting $\rho$, $p$-values, and pairwise valid `n` for all four workplace factors against sensitive information-sharing (`D2`–`D5`), plus any applicable non-parametric group comparison table if conducted.
-
----
-
-## 4. Thematic Analysis Procedure for RQ3 (Planned)
-
-* **Research Question(s) Addressed:**
-  * **RQ3 (Primary):** *"How do developers’ self-reported Shadow AI practices compare with team leads’ and IT managers’ accounts of company AI rules, perceived security risks, and existing formal and informal safeguards?"*
-  * **RQ1 & RQ2 (Contextualization):** Provides organizational context on perceived developer usage (`Q2`), policy clarity (`Q3`), and tool access/FX barriers (`Q4`).
-* **Required Variables or Evidence:**
-  * Anonymized transcripts/notes from `n` = 4–6 semi-structured management interviews (`Q1`–`Q10` in [management-interview-guide.md](file:///c:/Users/lilpa/Documents/shadow-ai/instruments/management-interview-guide.md)).
-  * Non-confidential company IT or security guidelines (`DOC-01`..), where available, as secondary context.
-* **Intended Analytical Procedure:**
-  * Conduct **basic thematic analysis** structured deductively around the four themes specified in the approved proposal:
-    1. **Policy clarity** (`Q3`, `Q3a`–`Q3c`): presence, specificity, and communication of AI guidelines.
-    2. **Tool access and payment barriers** (`Q4`, `Q4a`–`Q4c`): provisioning of approved tools, internal procurement delays, budget limits, FX shortages, and international payment-card restrictions.
-    3. **Perceived risks** (`Q5`–`Q7`): outgoing data-exposure risks (code, schemas, customer PII, credentials), incoming code vulnerabilities and agentic IDE risks, and regulatory compliance views (*Personal Data Protection Proclamation No. 1321/2024*, *Critical Infrastructure Cybersecurity Protection Proclamation No. 1426/2026*, and *NBE Directive No. SBB/83/2022*).
-    4. **Current safeguards** (`Q8`–`Q9`): formal technical/administrative controls (e.g., DLP, proxy rules, code reviews, enterprise opt-outs) and management awareness/views of informal developer prompt-cleaning habits.
-  * Steps: (1) read anonymized transcripts for familiarization; (2) code relevant text segments to the four primary themes while noting any recurring sub-patterns within each theme; (3) review any obtained non-confidential IT guidelines alongside Theme 1 and Theme 4; (4) synthesize findings with anonymized illustrative quotes (`MGR-01`, etc.).
-* **Expected Output:**
-  * A structured qualitative narrative and thematic summary table covering the four approved themes, supported by anonymized participant quotes and secondary policy context where available.
-
----
-
-## 5. Quantitative and Qualitative Integration (Planned)
-
-* **Research Question(s) Addressed:** **RQ1, RQ2, and RQ3** (with RQ3 directly comparing developer and management perspectives).
-* **Required Variables or Evidence:**
-  * Quantitative descriptive summaries (`B1`–`B4`, `C1`–`C3`, `D1`–`D5`, `E1`–`E4`, `F1`–`F5`, `H1`–`H6`) and Spearman correlation results (RQ2) from the developer survey (`n` = 25–35).
-  * Qualitative thematic summaries across the four management themes (`Q2`–`Q9`) and any secondary policy documents.
-* **Intended Analytical Procedure:**
-  * Construct a **side-by-side joint display (summary table)** organized around **RQ1–RQ3**.
-  * Juxtapose quantitative developer results against management interview themes for corresponding topics (e.g., tool usage & access levels; policy clarity `E1`–`E4` vs. `Q3`; FX/procurement barriers `F1`–`F5` vs. `Q4`; sensitive data sharing `D2`–`D5` vs. `Q5`; informal prompt-cleaning habits `H3`–`H6` vs. `Q9`).
-  * Classify each comparison point into three meta-inference categories per the approved proposal:
-    * **Agreement:** Developer data and management accounts align.
-    * **Divergence:** Developer practices/perceptions conflict with management accounts.
-    * **Visibility Gaps:** Developer Shadow AI practices or informal safeguards that management is unaware of (or vice versa).
-* **Expected Output:**
-  * A side-by-side RQ1–RQ3 mixed-methods integration table summarizing quantitative developer findings, qualitative management themes, and identified agreements, divergences, and visibility gaps.
-
----
-
-## 6. Missing-Data Handling (Planned)
-
-* **Research Question(s) Addressed:** Supports **RQ1, RQ2, and RQ3** (ensures transparent sample sizes and valid inference).
-* **Required Variables or Evidence:** Item-level response completeness logs across the developer survey (`DEV-01`..`DEV-N`) and interview/document completeness records (`MGR-01`..`MGR-0N`).
-* **Intended Analytical Procedure:**
-  * **Distinguish Structural Skips from Item Non-Response:**
-    * Responses skipped due to survey branching (e.g., `B1 = 1 (Never)` skipping `B2–B4`, `C`, `D`; or `B3 = Not applicable`) will be coded as *Not Applicable (Structural Skip)* and excluded from denominators for unapproved-tool items.
-    * Items left blank voluntarily by eligible respondents (per informed consent) will be coded as *Missing*.
-  * **Pairwise Deletion (Available-Case Analysis):**
-    * Given the small target sample (`n` = 25–35), **no statistical imputation** (e.g., mean or regression imputation) will be performed on missing Likert items.
-    * Descriptive statistics and Spearman correlations will use available cases per item/pair, reporting the exact valid `n` alongside every statistic.
-  * **Screening Exclusions:**
-    * Non-consenting (`Q0 = No`) or ineligible (`S1`–`S3`) submissions will be excluded prior to analysis and reported only in a sample-flow summary.
-  * **Qualitative & Secondary Data Gaps:**
-    * Unasked or non-applicable interview probes (e.g., `Q7b` on NBE Directive No. SBB/83/2022 for non-fintech organizations) will be marked *Not Applicable* rather than missing. Unavailability of non-confidential company IT guidelines will be documented explicitly.
-* **Expected Output:**
-  * A data-completeness and sample-flow note reporting total responses, screened-out cases, structural skips, and exact valid `n` for each descriptive table and correlation pair.
-
----
-
-## 7. Limitations and Interpretation Precautions (Planned)
-
-* **Research Question(s) Addressed:** Applies to interpretation across **RQ1, RQ2, and RQ3**.
-* **Required Evidence:** Methodological parameters from the approved proposal (`n` = 25–35 survey; `n` = 4–6 interviews; purposive/snowball sampling; cross-sectional self-report design).
-* **Intended Analytical Procedure / Interpretation Rules:**
-  1. **Small, Non-Probability Sample:** Purposive and snowball sampling across 3–5 accessible organizations limits statistical power and external generalizability; findings will be interpreted as descriptive of participating Addis Ababa teams rather than representative of all Ethiopian software organizations.
-  2. **Self-Report & Social Desirability Bias:** Because the study measures self-reported habits rather than technical breach audits, sensitive data-sharing (`D2`–`D5`) may be underreported and informal safety habits (`H3`–`H6`) may be overreported; management accounts (`Q3`–`Q9`) may similarly reflect idealized governance.
-  3. **Associational, Non-Causal Inference:** Spearman’s rank correlation ($\rho$) in a cross-sectional survey establishes monotonic association only, not causal direction between workplace factors and sensitive information-sharing.
-  4. **Aggregate Cross-Group Comparison (No Matched Dyads):** Strict anonymity prevents linking individual developers (`DEV-XX`) to specific managers (`MGR-XX`) or employers; side-by-side integration reflects aggregate cross-group patterns rather than audited team-by-team matches.
-  5. **Adapted Instruments & Pending Operationalization:** Because survey subscales were adapted for the local Addis Ababa context (including FX barriers and Ethiopian regulations), composite reliability (Cronbach's alpha) and the finalized `S3` experience cutoff (6 vs. 12 months) must be verified and documented before interpreting composite correlations.
-  6. **Scope Boundary:** No actual source code, logs, or confidential security configurations are collected; conclusions address behavioral and governance patterns rather than forensic security posture.
-* **Expected Output:**
-  * Explicit methodological caveats and scoped claims in the final research report and presentation, avoiding overgeneralization or causal language.
+# Data Analysis Plan (Planned vs. Implemented)
+ 
+> **Status: IMPLEMENTED (December 13, 2026).**
+> This document keeps the analysis plan from the approved proposal and records what was actually done with the
+> collected data. Where the plan and the data differ, a numbered **DECLARATION** explains the difference.
+> Sources: approved research proposal, research implementation plan, the questionnaire as deployed (Google Form,
+> items 1-21), the interview guide as used (7 questions), `data/survey_clean.csv`, and the three interview notes (P01-P03).
+> Quantitative analysis was run in **Python** (pandas, scipy) with `analysis/survey_analysis.py`.
+ 
+## Overview
+ 
+| Item | Planned | Actual |
+|---|---|---|
+| Developer survey | n = 25-35, 3-5 organizations | 16 submissions, 2 declined consent, **n = 14** analyzed |
+| Management interviews | n = 4-6, 20-30 minutes | **n = 3** (fintech startup, software services company, commercial bank), December 8, 10, 11, 2026 |
+| Design | Descriptive mixed methods, concurrent, integrated in a comparison table | Same |
+ 
+## Declarations (deviations from the plan)
+ 
+Each declaration is repeated where it applies. Delete any that your team decides are not needed.
+ 
+| # | Declaration |
+|---|---|
+| D1 | **Sample size.** The survey has n = 14 (planned 25-35) and the interviews n = 3 (planned 4-6). All results are exploratory. The number of distinct organizations is not known because the survey is anonymous and records only organization type (Q4, 13 answers). |
+| D2 | **Item codes.** The deployed questionnaire numbers items 1-21. The plan's codes (Q0, S1-S5, B-H) belong to the earlier draft. The mapping is in the variable map below. |
+| D3 | **No eligibility screen.** The deployed form had no eligibility items (plan S1-S3) and the minimum-experience cutoff was not applied. Every respondent who consented was analyzed. 8 of 14 (57.1%) have under one year of experience, 4 have under six months. |
+| D4 | **Items not collected:** team size (S5), reasons for unapproved use (B4), highest project-access level and web-chat vs. IDE/CLI frequency (C1-C3), credentials/API keys as an information type (D5), payment-barrier item (F5), and the productivity-benefit items (G4-G6). **RQ2 therefore covers three of the four planned workplace factors; perceived productivity benefits were not measured.** |
+| D5 | **No composite scores or Cronbach's alpha.** The deployed form uses single items for each construct, so subscale reliability cannot be computed. Single items are analyzed directly. |
+| D6 | **Outcome variable.** Instead of a D2-D5 composite, two outcomes were used: Q11 (how often confidential information is shared, ordinal) and a 0-4 count of sensitive information types in Q10. |
+| D7 | **No group comparisons.** Mann-Whitney U and Kruskal-Wallis tests were not run because subgroups (organization type, approval status) are too small with n = 14. |
+| D8 | **Interview guide.** Seven questions were used, not ten, with no sub-probes and no separate probe on regulation. Regulations were mentioned unprompted by P02 (Proclamation No. 1321/2024) and P03 (National Bank of Ethiopia directives). Proclamation No. 1426/2026 was not mentioned. |
+| D9 | **Interview data format.** Data are interviewer notes, not audio or verbatim transcripts, so there was no audio-deletion step. Participants are coded P01-P03 (plan: MGR-01..). No secondary company IT/security documents (DOC-01..) were collected. |
+| D10 | **Anonymization.** The Timestamp and consent columns were removed and respondents were coded R01-R14 (plan: DEV-01..). |
+| D11 | **Skip logic.** The form had no skip logic, so there are no structural skips. The only blank among consenting respondents is Q4 (one respondent). Q21 (optional open-ended) received no responses. |
+| D12 | **Multiple testing.** Ten Spearman tests were run with no correction. Results are exploratory. |
+| D13 | **References.** Links to local-only files and absolute computer paths were removed so the document works for anyone who opens the repository. |
+| D14 | **AI assistance.** Generative AI helped with the analysis script, tables, coding suggestions, and wording. The group checked the outputs against `data/survey_clean.csv` and the interview notes. |
+ 
+## Variable map: plan codes to deployed items
+ 
+| Planned | Meaning | Deployed item | Note |
+|---|---|---|---|
+| Q0 | Consent | Q1 | 14 Yes, 2 No |
+| S1-S3 | Eligibility | none (Q3 = experience) | D3 |
+| S2 | Organization type | Q4 | 13 valid |
+| S3 | Experience | Q3 | Categories |
+| S4 | Role | Q2 | |
+| S5 | Team size | none | D4 |
+| B1 | Usage frequency | Q5 (yes/no) | All 14 yes |
+| B2 | Tool types | Q6 | Select all |
+| B3 | Approval status | Q8 | |
+| B4 | Reasons | none | D4 |
+| (new) | Unapproved-use frequency | Q9 | |
+| C1-C3 | Project access | Q13 (main access mode), Q6 (plugins) | Proxy only, D4 |
+| D1 | General coding questions | Q10 option | |
+| D2 / D3 | Source code / database schemas | Q10 options | |
+| D4 | Logs with customer data | Q10 "error messages or logs" and "customer-related information" | Two separate options |
+| D5 | Credentials | none | D4 |
+| (new) | Frequency of sharing confidential information | Q11 | |
+| H3 | Removing identifiers | Q12 | |
+| H4-H6 | Code review habits | Q20 | |
+| E1-E4 | Policy clarity and awareness | Q14, Q15 | Single items |
+| F1-F4 | Access to approved tools | Q16, Q17 | Single items |
+| G1-G3 | Workload pressure | Q18 | Single item |
+| G4-G6 | Productivity benefits | none | D4 |
+| H1-H2 | Risk perception | Q19 | |
+ 
+## 1. Data Preparation and Anonymization
+ 
+* **Research questions:** RQ1, RQ2, RQ3.
+* **What was done:**
+  1. Raw Google Form export: 16 submissions. The 2 with Q1 = "No" were excluded (n = 14). The raw file is kept locally and is not in the repository.
+  2. No eligibility screening was available (D3). No names, emails, employer names, credentials, or source code are in the data.
+  3. Timestamp and consent columns were removed and respondents coded R01-R14 (D10), producing `data/survey_clean.csv`.
+  4. Agreement items were coded 1-5. Frequency items were coded never = 1, rarely = 2, sometimes = 3 (no "often" or "always" answers occurred on Q11). "Not sure" was treated as missing. Multi-select items were split on ";" (D5, D11).
+  5. Interview notes were coded P01-P03 and kept at role and sector level only (D9).
+* **Output:** `data/survey_clean.csv`, `analysis/analysis_log.md`.
+ 
+## 2. Descriptive Statistics (RQ1, developer-side RQ3)
+ 
+* **Procedure:** counts and percentages for all items. Means and SDs were not the focus because items are single ordinal items and n = 14.
+* **Key results (n = 14):** all 14 use AI tools; 10 (71.4%) report some unapproved use (3 unsure); only 3 (21.4%) say all tools are approved; 7 (50.0%) share work source code and 7 (50.0%) database structures, 10 (71.4%) share error messages or logs, 3 (21.4%) customer-related information; 6 (42.9%) mainly use an editor assistant and 3 (21.4%) a tool that can run commands; 10 (71.4%) review and test AI-generated code.
+* **Output:** `analysis/results_frequencies.csv`, `analysis/results_multiselect.csv`, `analysis/results_tables.md` (Tables 1-3).
+ 
+## 3. Spearman Rank Correlation (RQ2)
+ 
+* **Predictors (single items):** Q14 clear rules, Q15 know which tools are allowed, Q16 suitable tools provided, Q17 access difficult, Q18 workload pressure (D4: no productivity items).
+* **Outcomes:** Q11 sharing confidential information (n = 13 after removing "Not sure") and the 0-4 sensitive-type count (n = 14) (D6).
+* **Procedure:** Spearman's rho with two-tailed p-values, pairwise deletion, valid n reported (D7, D12). Kendall's tau-b was used as a robustness check for the one result below .05.
+* **Results:** only Q15 vs. Q11 reached p < .05 (rho = -0.70, p = .008, n = 13; tau-b = -0.63, p = .015). Q14 (rho = -0.47, p = .102) and Q16 (rho = -0.52, p = .065) lean the same way but are not significant. Q17 and Q18 are not significant. No condition correlates with the sensitive-type count (|rho| <= 0.18). With ten tests, the one significant result would not survive a Bonferroni correction (p < .005).
+* **Output:** `analysis/results_spearman.csv`, `analysis/results_tables.md` (Table 4).
+ 
+## 4. Thematic Analysis (RQ3)
+ 
+* **Procedure:** deductive coding around the four proposal themes, with inductive codes added (`interview_codebook.md`). Mapping of the 7 interview questions: policy clarity (Q1); tool access and payment barriers (Q2, Q3); perceived risks (Q4, Q5, Q6); current safeguards (Q5, Q6, Q7). See D8, D9.
+* **Results:** seven themes, each present in all three interviews: policy clarity varies by sector; approved-tool access gap; pressure drives workarounds; outbound risk handled mostly through trust; verification is not AI-specific; blind spots on personal devices and local extensions; gap between expectation and practice.
+* **Output:** `analysis/interview_codebook.md`, `analysis/interview_coding_matrix.md`.
+ 
+## 5. Quantitative and Qualitative Integration
+ 
+* **Procedure:** a joint display organized by RQ, comparing developer results with manager themes and classifying each row as convergence, divergence, or visibility gap.
+* **Results:** convergence on unapproved use, access barriers, work pressure, and sensitive-information risk. Divergence on policy clarity (an emailed policy vs. 28.6% of developers agreeing rules are clear). Visibility gap on tool autonomy (managers describe web chat only or blocked plugins, while 42.9% of developers mainly use an editor assistant and 21.4% a tool that runs commands).
+* **Output:** `analysis/joint_display.md`.
+ 
+## 6. Missing-Data Handling
+ 
+* No imputation. Available-case (pairwise) analysis with valid n reported.
+* Sample flow: 16 submissions, 2 non-consenting excluded, 14 analyzed. Q4: 1 blank (13 valid). Q11: 1 "Not sure" treated as missing in correlations (13 valid). Q21: no responses. No structural skips (D11).
+ 
+## 7. Limitations and Interpretation Precautions
+ 
+1. Small, non-probability sample (n = 14 and 3 interviews): descriptive of participants only (D1).
+2. No eligibility screen: 8 of 14 respondents have under one year of experience (D3).
+3. Self-report and social-desirability bias. Three of the four respondents who said they never share confidential information still reported sharing work source code or database structures, suggesting "confidential" was read narrowly.
+4. Associations are cross-sectional and not causal. Q11 has no "often" or "always" answers (restricted range). Ten tests, no correction (D12).
+5. Anonymity prevents linking developers to managers; comparisons are at the pattern level.
+6. Single-item measures, no reliability estimates, and no productivity-benefit measure (D4, D5).
+7. Interview data are notes from one interviewer for three managers, so themes are indicative, not saturated (D9).
+8. No source code, logs, or credentials were collected; conclusions address behavior and governance, not forensic security.
+ 
+## 8. Analysis Files
+ 
+| File | Purpose |
+|---|---|
+| `survey_analysis.py` | Cleaning, frequencies, Spearman |
+| `results_frequencies.csv`, `results_multiselect.csv`, `results_spearman.csv` | Script outputs |
+| `results_tables.md` | Tables 1-4 for the report |
+| `interview_codebook.md`, `interview_coding_matrix.md` | Thematic analysis |
+| `joint_display.md` | Integration table |
+| `analysis_log.md` | Decision log |
+| `README.md` | File guide and rerun steps |
+ 
