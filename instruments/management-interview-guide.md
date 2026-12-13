@@ -1,102 +1,234 @@
-# Management Semi-Structured Interview Guide (Draft)
+# Management Interview Guide
 
-**Project:** Shadow AI in Software Development: Organizational Governance and Developer Workarounds in Addis Ababa  
-**Target Population:** Team leads, senior engineers, and IT/security managers in local software companies, fintech teams, and organizational IT departments in Addis Ababa, Ethiopia  
-**Target Sample Size:** 4–6 participants (purposive sampling)  
-**Target Duration:** 20–30 minutes  
-**Format:** Semi-structured interview (core open-ended questions with follow-up probes)
-
----
-
-## Interviewer Preparation & Ethical Protocol
-
-1. **Anonymization:** Assign each participant a pseudonym/code (e.g., `MGR-01`). Do **not** record personal names, employer names, actual source code, credentials, or confidential system configurations in the transcript or final dataset.
-2. **Secondary Document Request (Optional):** Where appropriate and non-confidential, ask at the end whether the organization has a shareable, non-confidential IT or AI usage guideline for secondary context.
-3. **Pacing:** Keep the interview focused within **20–30 minutes** by using the follow-up probes selectively based on the participant's role (e.g., team lead vs. IT/security manager).
+**Project:** Shadow AI in Software Development: Organizational Governance and Developer Workarounds in Addis Ababa
+**Target Population:** Team leads, senior engineers, and IT/security managers involved in software development workflows or organizational IT policies in local software companies, fintech teams, and organizational IT departments in Addis Ababa, Ethiopia
+**Target Sample Size:** 4–6 participants (purposive sampling)
+**Target Duration:** 20–30 minutes
+**Format:** Semi-structured interview (7 core open-ended questions, optional follow-up probes, closing question)
+**Status:** Final wording taken from the Management Interview Guide PDF; local-context probes, mapping, and validation notes carried over from the approved draft. 
 
 ---
 
-## Participant Information and Informed Consent Script
+## Purpose of the Interview
 
-*(Read aloud or provide in writing before starting the interview and before any audio recording.)*
-
-> **Consent Script:**  
-> "Thank you for taking the time to speak with me today. We are conducting an academic research study on how software development teams in Addis Ababa govern and use AI coding tools, including the practical challenges of tool access, data protection, and security safeguards.  
->  
-> This interview will take approximately 20 to 30 minutes. Your participation is completely voluntary. You may decline to answer any question or stop the interview at any point without any consequence.  
->  
-> All interview notes and transcripts will be **anonymized** prior to analysis—neither your name nor your organization's name will appear in our dataset, analysis, or final report. Please do **not** share any actual source code, credentials, customer data, or confidential company secrets during our conversation.  
->  
-> With your permission, I would like to take notes [and/or record audio for transcription, which will be deleted after anonymized transcription].  
->  
-> 1. Do you understand this information and voluntarily agree to participate?  
-> 2. Do you consent to [audio recording / written note-taking]?"
-
-* **Consent Recorded:** [ ] Yes, verbal/written consent obtained &nbsp;&nbsp; [ ] Recording permitted &nbsp;&nbsp; [ ] Notes only
+This interview explores how organizations guide the use of AI tools in software development, the challenges developers may face, and the safeguards used to protect information and code.
 
 ---
 
-## Section 1: Role Context & Developer AI Usage Overview (2–3 minutes)
+## Interviewer Preparation and Ethical Protocol
 
-* **Q1.** Could you briefly describe your role and your responsibilities regarding software development workflows, team oversight, or IT/security governance? *(Keep description general; avoid naming the organization.)*
-  * *Follow-up:* Approximately how many developers or engineering teams do you oversee or support?
-
-* **Q2.** From your perspective, how are developers on your team(s) currently using AI coding tools (such as web-based AI chatbots or IDE coding plugins) in their day-to-day work? **[Validation Flag]**
-  * *Follow-up 2a:* What do you think primarily motivates developers to use unapproved or personal AI tools rather than waiting for official tools (e.g., deadlines, productivity, lack of alternatives)?
-  * *Follow-up 2b:* How does management or IT typically become aware of unapproved AI tool usage (e.g., informal observation, code reviews, system logs, or network traffic monitoring)?
+1. **Anonymization:** Assign each participant a code (e.g., `MGR-01`). Do **not** record personal names, employer names, actual source code, credentials, or confidential system configurations in notes, transcripts, or the final dataset.
+2. **Pacing:** Use the optional follow-up probes selectively based on the participant's role (e.g., team lead vs. IT/security manager). Probes marked **[Local probe]** come from the approved draft and are lower priority if time is short.
+3. **Recording:** Audio recording is optional. Start recording only if the participant gives permission. If permission is not given, do not record, and take notes only if the participant agrees. Delete audio after anonymized transcription.
+4. **Secondary documents (optional):** At the end, ask whether the organization has a shareable, non-confidential IT or AI usage guideline for background context.
 
 ---
 
-## Section 2: Organizational AI Policies & Clarity (Theme 1 — 5–6 minutes)
+## Interview Information
 
-* **Q3.** Does your organization currently have a formal written policy or set of guidelines covering the use of AI coding tools?
-  * *Follow-up 3a:* If **yes**, what does the policy cover (e.g., approved vs. prohibited tools, restrictions on pasting source code or customer data), and how is it communicated to developers?
-  * *Follow-up 3b:* If **no** or **informal**, what unwritten expectations exist, and why has a formal policy not yet been established?
-  * *Follow-up 3c:* How confident are you that developers on the ground clearly understand what is permitted versus prohibited? **[Validation Flag]**
-
----
-
-## Section 3: Tool Access, Purchasing, and Payment/FX Barriers (Theme 2 — 5–6 minutes)
-
-* **Q4.** Does your organization currently provide officially approved, enterprise, or privacy-protected AI coding tools to developers?
-  * *Follow-up 4a:* If **yes**, how are licenses provisioned, and do all developers have access?
-  * *Follow-up 4b:* If **no** or **partially**, what are the main barriers to procuring approved AI tools for your team?
-  * *Follow-up 4c (Local Context Probe):* To what extent do internal procurement/IT approval delays, budget limits, **foreign-exchange (FX) shortages**, or **international payment-card restrictions** affect your ability to purchase enterprise AI licenses? **[Validation Flag]**
+| Field | Entry |
+| :--- | :--- |
+| Date | |
+| Interview ID (e.g., `MGR-01`) | |
+| Participant role | |
+| Interview mode (in person / online) | |
+| Interviewer | |
+| Start / end time (optional) | |
 
 ---
 
-## Section 4: Security Risks and Data Protection / Regulatory Compliance (Theme 3 — 6–8 minutes)
+## Opening Statement and Consent
 
-* **Q5.** What do you see as the biggest **outgoing data-exposure risks** if developers paste work materials into free consumer AI tools?
-  * *Follow-up 5a:* Specifically, how concerned are you about developers sharing (i) private source code or business logic, (ii) database schemas, (iii) API keys/credentials, or (iv) production error logs containing customer information (such as names, phone numbers, or account details)? **[Validation Flag]**
-  * *Follow-up 5b:* Do developers have access to isolated test environments with synthetic (fake) data, or do they sometimes troubleshoot using real production logs or customer data?
+*(Read aloud, or provide in writing, before starting the interview and before any audio recording.)*
 
-* **Q6.** On the **incoming code** side, what risks do you associate with developers copying AI-generated code into production projects?
-  * *Follow-up 6a:* Have you observed or worried about unverified AI-generated code introducing security vulnerabilities, hidden bugs, or maintenance issues?
-  * *Follow-up 6b:* How do you view newer IDE plugins or agentic tools that can automatically read local project files or execute terminal commands?
+> "Thank you for taking part. We are conducting a student research study about AI use in software development and organizational guidance. We are interested in general practices and views, not confidential company details. Please focus on general workplace practices and experiences. There is no need to mention specific individuals, organizations, or sensitive internal information.
+>
+> Your responses will be anonymized in our research notes and report. Participation is voluntary; you may skip any question or stop the interview at any time without any consequence. The interview is expected to take about 20–30 minutes. Please do not share any actual source code, credentials, customer data, or confidential company information.
+>
+> With your permission, I would like to take written notes, and, if you agree, record audio for transcription. The recording will be deleted after anonymized transcription."
 
-* **Q7.** How do Ethiopian data protection and cybersecurity regulations influence your organization's stance on external AI tools? **[Validation Flag]**
-  * *Follow-up 7a:* Are you familiar with or currently aligning practices with the *Personal Data Protection Proclamation No. 1321/2024* (e.g., cross-border data transfer/customer PII rules) or the *Critical Infrastructure Cybersecurity Protection Proclamation No. 1426/2026*?
-  * *Follow-up 7b (For banking/fintech participants):* How does the *National Bank of Ethiopia (NBE) Directive No. SBB/83/2022* (IT risk management and third-party oversight) shape your rules on developer AI use?
+**Before beginning, confirm:**
 
----
+- [ ] The participant understands the purpose of the study.
+- [ ] The participant understands that participation is voluntary and that they may skip questions or stop.
+- [ ] The participant agrees to take part in the interview.
 
-## Section 5: Existing Formal and Informal Safeguards (Theme 4 — 5–6 minutes)
+| Consent item | Response |
+| :--- | :--- |
+| Consent to participate | [ ] Yes  [ ] No |
+| Permission to take written notes | [ ] Yes  [ ] No |
+| Permission to audio-record (optional) | [ ] Yes  [ ] No  [ ] Recording will not be used |
 
-* **Q8.** What **formal technical or administrative safeguards** does your organization currently have in place to manage AI-related risks?
-  * *Follow-up 8a:* For example, do you use network/proxy restrictions, Data Loss Prevention (DLP), mandatory security/code reviews, or enterprise AI accounts with data-retention opt-outs?
-  * *Follow-up 8b:* How effective do you think these formal safeguards are in practice?
-
-* **Q9.** Are you aware of any **informal safety habits** developers use on their own (for example, manually removing company names, customer details, or API keys before prompting external AI tools)? **[Validation Flag]**
-  * *Follow-up 9a:* Do you view informal prompt-cleaning as a helpful stopgap, or does it still leave unacceptable blind spots for the organization?
-  * *Follow-up 9b:* Looking ahead, what single practical change (e.g., clearer guidelines, an approved enterprise tool, or developer training) would most improve AI governance in your organization?
+*If consent is not given, thank the participant and end the session.*
 
 ---
 
-## Closing (1 minute)
+## Interview Questions
 
-* **Q10.** Is there anything else about AI tool governance, developer workarounds, or security safeguards in Addis Ababa software teams that we haven't covered?
-* *(Optional)* If your organization has any **non-confidential** IT or AI usage guidelines that can be shared for background context, would you be willing to share a copy?
+### Q1. Does your organization have rules or guidelines about using AI tools for software development? *(Theme 1: Policy clarity, ~4 min)*
+
+**Optional follow-up questions:**
+- How are these rules communicated to developers?
+- Are the rules written, informal, or both?
+- What happens if there are no clear rules?
+- **[Local probe]** How confident are you that developers on the ground clearly understand what is permitted versus prohibited?
+
+**Interview notes:**
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+---
+
+### Q2. Which AI tools are approved or provided for developers in your organization? *(Theme 2: Tool access and barriers, ~5 min)*
+
+**Optional follow-up questions:**
+- How are tools reviewed and approved?
+- What makes it difficult to obtain suitable tools, if anything?
+- What can developers do when an approved tool is not available?
+- **[Local probe]** To what extent do internal approval delays, budget limits, **foreign-exchange (FX) shortages**, or **international payment-card restrictions** affect your ability to buy enterprise AI licenses?
+
+**Interview notes:**
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+---
+
+### Q3. What do you think leads developers to use AI tools that have not been officially approved? *(Theme 2: Drivers of workarounds, ~4 min)*
+
+**Optional follow-up questions:**
+- Do deadlines or workload play a role?
+- Do developers find some external tools more useful or easier to access?
+- How does management become aware of these practices?
+  *(Prompt if needed: informal observation, code reviews, system logs, network monitoring.)*
+
+**Interview notes:**
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+---
+
+### Q4. What concerns does your organization have about information developers may share with AI tools? *(Theme 3: Outgoing data-exposure risk, ~5 min)*
+
+**Optional follow-up questions:**
+- Are source code, database information, logs, or customer information treated differently?
+- What guidance is given about sharing work information?
+- What should a developer do when unsure whether information can be shared?
+- **[Local probe]** Do developers have isolated test environments with synthetic (fake) data, or do they sometimes troubleshoot using real production logs or customer data?
+- **[Local probe]** Are you aware of informal habits developers use on their own, such as removing company names, customer details, or API keys before prompting an AI tool? Is that a helpful stopgap, or does it leave blind spots?
+- **[Local probe, optional]** Do Ethiopian data protection rules (e.g., *Personal Data Protection Proclamation No. 1321/2024*, cross-border transfer and customer data) or cybersecurity rules (e.g., *Critical Infrastructure Cybersecurity Protection Proclamation No. 1426/2026*) influence your organization's stance on external AI tools?
+- **[Local probe, banking/fintech participants only]** How do *National Bank of Ethiopia Directive No. SBB/83/2022* (IT risk management and third-party oversight) shape your rules on developer AI use?
+
+**Interview notes:**
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+---
+
+### Q5. How does your organization ensure that AI-generated code is checked before it is used? *(Theme 3: Incoming code risk, ~3 min)*
+
+**Optional follow-up questions:**
+- Who is expected to review or test the code?
+- Are normal code review and security testing procedures followed?
+- What makes checking AI-generated code challenging?
+
+**Interview notes:**
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+---
+
+### Q6. Are there safeguards for AI tools or plugins that can access project files or perform actions? *(Theme 4: Safeguards for agentic tools, ~3 min)*
+
+**Optional follow-up questions:**
+- Are permissions or access levels limited?
+- How are these tools assessed before use?
+- Are there safeguards you would like to introduce?
+- **[Local probe]** Do you use network/proxy restrictions, data loss prevention (DLP), or enterprise AI accounts with data-retention opt-outs? How effective are they in practice?
+
+**Interview notes:**
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+---
+
+### Q7. How well do developers' day-to-day AI practices match the organization's expectations? *(Theme 4: Gap between policy and practice, ~3 min)*
+
+**Optional follow-up questions:**
+- Where do misunderstandings or differences occur?
+- How could communication between developers and management improve?
+- What practical changes would you recommend for safer AI use?
+  *(If time allows, ask for the single most important change: clearer guidelines, an approved enterprise tool, or developer training.)*
+
+**Interview notes:**
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+---
+
+## Closing Question
+
+**Is there anything else about AI use or AI governance in software development that you think is important for this study?**
+
+**Additional notes:**
+
+&nbsp;
+
+&nbsp;
+
+**Optional:** If your organization has any **non-confidential** IT or AI usage guidelines that can be shared for background context, would you be willing to share a copy?  [ ] Yes  [ ] No
+
+---
+
+## Closing Statement
+
+> "Thank you for your time and for sharing your views. Your contribution will help us understand AI use and governance in software development teams."
+
+---
+
+## Suggested Time Plan
+
+| Segment | Minutes |
+| :--- | :---: |
+| Opening statement and consent | 2 |
+| Q1 Policy clarity | 4 |
+| Q2 Tool access and barriers | 5 |
+| Q3 Drivers of unapproved use | 4 |
+| Q4 Information-sharing concerns | 5 |
+| Q5 Checking AI-generated code | 3 |
+| Q6 Safeguards for agentic tools | 3 |
+| Q7 Practice vs. expectations | 3 |
+| Closing question and statement | 1 |
+| **Total** | **30** |
+
+*If running over, skip the [Local probe] items first.*
 
 ---
 
@@ -104,21 +236,26 @@
 
 | Question(s) | Qualitative Theme / Topic | Research Question(s) | Specific Objective(s) | Source / Adaptation Status | Validation Flag |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Q1–Q2** | Role Context & Perceived Developer AI Use / Drivers | **RQ3** (contextualizes **RQ1–RQ2**) | **Objective 3** (contextualizes **Obj 1–2**) | Adapted from Shadow IT visibility & workaround driver framing (Alter, 2014; Haag et al., 2019) | **Yes** — Check probe specificity for monitoring/logs (`Q2b`) |
-| **Q3** | Theme 1: Policy Clarity | **RQ3** (contextualizes **RQ2**) | **Objective 3** (contextualizes **Obj 2**) | Adapted from Shadow IT governance & policy clarity literature (Haag et al., 2019; Ferede et al., 2026) | **Yes** — Verify clarity of `Q3c` perception vs. reality probe |
-| **Q4** | Theme 2: Tool Access and Payment Barriers | **RQ3** (contextualizes **RQ2**) | **Objective 3** (contextualizes **Obj 2**) | `Q4–Q4b` adapted from organizational tool obstruction/workarounds (Alter, 2014; Ferneley & Sobreperez, 2006); `Q4c` newly developed for Addis Ababa FX/payment barriers | **Yes** — Confirm sensitivity/comfort discussing FX & procurement barriers (`Q4c`) |
-| **Q5–Q7** | Theme 3: Perceived Risks & Data Protection / Compliance | **RQ3** | **Objective 3** | `Q5–Q6` adapted from outgoing leak, insecure code, & autonomous AI risk studies (Pearce et al., 2022; Perry et al., 2023; Berente et al., 2021; Shunmugasundaram et al., 2026); `Q7` newly developed for Ethiopian regulations | **Yes** — Verify PII examples (`Q5a`) & regulatory applicability across non-fintech firms (`Q7`) |
-| **Q8–Q9** | Theme 4: Current Safeguards (Formal & Informal) | **RQ3** | **Objective 3** | `Q8` adapted from IS/Shadow IT control mechanisms (Haag & Eckhardt, 2017; Berente et al., 2021); `Q9` newly developed to mirror developer prompt-cleaning items (`H3–H6`) | **Yes** — Validate alignment with developer survey `H3–H6` for side-by-side integration |
-| **Q10** | Closing & Optional Secondary Document Request | **RQ3** | **Objective 3** | Newly developed per approved proposal secondary data plan | No |
+| **Q1** | Theme 1: Policy clarity | **RQ3** (contextualizes **RQ2**) | **Objective 3** (contextualizes **Obj 2**) | Adapted from Shadow IT governance and policy clarity literature (Haag et al., 2019; Ferede et al., 2026) | **Yes**: check the perception-vs-reality probe |
+| **Q2** | Theme 2: Tool access, approval, and payment/FX barriers | **RQ3** (contextualizes **RQ2**) | **Objective 3** (contextualizes **Obj 2**) | Core question adapted from organizational tool obstruction (Alter, 2014; Ferneley & Sobreperez, 2006); FX probe newly developed for the Addis Ababa context | **Yes**: confirm comfort discussing FX and procurement barriers |
+| **Q3** | Theme 2: Drivers of workarounds and management visibility | **RQ3** (contextualizes **RQ1–RQ2**) | **Objective 3** (contextualizes **Obj 1–2**) | Adapted from Shadow IT visibility and workaround driver framing (Alter, 2014; Haag et al., 2019) | **Yes**: check monitoring/log prompt specificity |
+| **Q4** | Theme 3: Outgoing data exposure, informal habits, regulatory context | **RQ3** | **Objective 3** | Core question adapted from outgoing-leak studies (Shunmugasundaram et al., 2026); informal-habit probe mirrors developer questionnaire `Q12`; regulatory probes newly developed for Ethiopian regulations | **Yes**: verify PII examples, regulatory applicability for non-fintech firms, and alignment with `Q10–Q12` of the questionnaire |
+| **Q5** | Theme 3: Incoming AI-generated code risk | **RQ3** | **Objective 3** | Adapted from insecure AI code studies (Pearce et al., 2022; Perry et al., 2023) | Pilot clarity check; side-by-side with questionnaire `Q20` |
+| **Q6** | Theme 4: Safeguards for agentic tools and plugins | **RQ3** | **Objective 3** | Adapted from IS/Shadow IT control mechanisms and AI autonomy (Haag & Eckhardt, 2017; Berente et al., 2021; Shunmugasundaram et al., 2026) | Side-by-side with questionnaire `Q13` |
+| **Q7** | Theme 4: Practice-vs-expectation gap and recommendations | **RQ3** | **Objective 3** | Adapted from Shadow IT workaround and governance framing (Alter, 2014; Haag et al., 2019) | Side-by-side with questionnaire `Q14–Q18`, `Q21` |
+| **Closing** | Additional input and secondary document request | **RQ3** | **Objective 3** | Newly developed per approved proposal secondary-data plan | No |
 
 ---
 
-## Validation and Pre-Testing Notes (Draft Status)
+## Validation and Pre-Testing Notes
 
-This interview guide is a **draft** and has **not** been piloted, validated, or administered. Before conducting management interviews (`n` = 4–6), the following checks are recommended:
-1. **Timing & Flow Check:** Pre-test the guide in a mock interview to confirm all 5 sections and priority probes fit comfortably within the **20-to-30-minute** target window.
-2. **Terminology & Sensitivity Check:** Confirm that local examples (e.g., customer PII examples in `Q5a`, FX/payment-card barriers in `Q4c`, and monitoring probes in `Q2b`) are clear and do not cause reluctance among respondents.
-3. **Regulatory Scope Tailoring:** Confirm skip/tailoring rules for `Q7b` (NBE Directive No. SBB/83/2022) when interviewing non-banking/non-fintech IT managers.
+This guide has **not** been piloted, validated, or administered. Before conducting interviews (n = 4–6):
+
+1. **Timing and flow check:** run a mock interview to confirm that all seven questions and priority probes fit within 20–30 minutes. Adjust the time plan if needed.
+2. **Terminology and sensitivity check:** confirm that FX/payment-card probes (`Q2`), monitoring probes (`Q3`), and customer PII examples (`Q4`) are clear and do not cause reluctance.
+3. **Regulatory scope tailoring:** skip the NBE Directive probe for non-banking/non-fintech participants; confirm that participants are familiar enough with the proclamations to answer, and rephrase in general terms ("data protection rules") if not.
+4. **Citation check:** verify the proclamation and directive numbers, titles, and dates against official gazette sources before citing them in the final report.
+5. **Cross-instrument alignment:** after piloting, check that themes in `Q4` and `Q7` can be compared with the developer questionnaire items listed in the mapping table.
 
 ---
 
@@ -127,12 +264,12 @@ This interview guide is a **draft** and has **not** been piloted, validated, or 
 * Alter, S. (2014). Theory of workarounds. *Communications of the Association for Information Systems*, *34*(1), 1041–1066.
 * Berente, N., Gu, B., Recker, J., & Santhanam, R. (2021). Managing artificial intelligence. *MIS Quarterly*, *45*(3), 1433–1450.
 * Federal Democratic Republic of Ethiopia [FDRE]. (2024). *Personal Data Protection Proclamation No. 1321/2024*.
-* Federal Democratic Republic of Ethiopia [FDRE]. (2026). *Critical Infrastructure Cybersecurity Protection Proclamation No. 1426/2026*.
-* Ferede, T., et al. (2026). *(As cited in the approved research proposal regarding AI adoption, infrastructure, and institutional policy gaps in Ethiopia).*
+* Federal Democratic Republic of Ethiopia [FDRE]. (2026). *Critical Infrastructure Cybersecurity Protection Proclamation No. 1426/2026*. **[Verify title, number, and date.]**
+* Ferede, T., et al. (2026). *(As cited in the approved research proposal regarding AI adoption, infrastructure, and institutional policy gaps in Ethiopia).* **[Complete author list and source details from the proposal.]**
 * Ferneley, E. H., & Sobreperez, P. (2006). Resist, comply or workaround? An examination of different facets of user engagement with information systems. *European Journal of Information Systems*, *15*(4), 345–356.
 * Haag, S., & Eckhardt, A. (2017). Shadow IT. *Business & Information Systems Engineering*, *59*(6), 469–473.
-* Haag, S., Eckhardt, A., & Bozoyan, C. (2019). Are shadow system users the better IS users? Insights of a lab experiment. *Computers & Security* / *Information Systems* *(as cited in approved proposal)*.
-* National Bank of Ethiopia [NBE]. (2022). *Directive No. SBB/83/2022*.
+* Haag, S., Eckhardt, A., & Bozoyan, C. (2019). Are shadow system users the better IS users? Insights of a lab experiment. *(As cited in approved proposal.)* **[Verify year and venue before submission; the draft left the venue unresolved.]**
+* National Bank of Ethiopia [NBE]. (2022). *Directive No. SBB/83/2022*. **[Verify full directive title.]**
 * Pearce, H., Ahmad, B., Tan, B., Dolan-Gavitt, B., & Karri, R. (2022). Asleep at the keyboard? Assessing the security of GitHub Copilot's code contributions. *2022 IEEE Symposium on Security and Privacy (SP)*, 754–768.
 * Perry, N., Srivastava, M., Kumar, D., & Boneh, D. (2023). Do users write more insecure code with AI assistants? *Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security (CCS)*, 2785–2799.
-* Shunmugasundaram, et al. (2026). *(As cited in the approved research proposal regarding Shadow AI definitions, outgoing data leaks, and autonomous coding tools).*
+* Shunmugasundaram, et al. (2026). *(As cited in the approved research proposal regarding Shadow AI definitions, outgoing data leaks, and autonomous coding tools).* **[Complete author list and source details from the proposal.]**
