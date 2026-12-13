@@ -17,7 +17,7 @@ This document records the research design from the approved proposal alongside i
 | **Partially Completed** | Pilot testing | The **Management Interview Guide** was pilot-tested on December 10, 2026 with 3 senior software engineering students (18 minutes; revisions to Q3 and Q4 documented in `pilot-study/pilot-study-summary.md`). The **Developer Questionnaire** was not formally piloted prior to deployment. |
 | **Completed** | Participant recruitment & data collection | Collected `n = 16` survey submissions (`n = 14` consenting, vs. target 25–35) and `n = 3` management interviews (`P01`–`P03` on Dec 8, 10, 11, 2026, vs. target 4–6). No secondary company IT/security guidelines were obtained. |
 | **Completed** | Data cleaning, analysis, & integration | Executed Python quantitative analysis (`analysis/survey_analysis.py`), 6-phase thematic analysis (`analysis/interview_codebook.md`), and RQ1–RQ3 joint display (`analysis/joint_display.md`). |
-| **Completed** | Final reporting & deliverables | Produced the final report (`report/Shadow_AI_Final_Research_Report.pdf`), presentation slides (`presentation/Shadow-AI-in-Software-Development.pptx`), anonymized dataset, analysis files, contribution statement, and AI usage declaration. |
+| **Completed** | Final reporting & deliverables | Produced the final report (`report/Shadow_AI_Final_Report_Revised.pdf`), presentation slides (`presentation/Shadow-AI-in-Software-Development.pptx`), anonymized dataset, analysis files, contribution statement, and AI usage declaration. |
 
 ---
 

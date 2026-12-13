@@ -10,7 +10,7 @@ This study investigates how software developers in Addis Ababa use unapproved AI
 
 | Deliverable | File | Notes |
 | :--- | :--- | :--- |
-| **Final Research Report** | [`report/Shadow_AI_Final_Research_Report.pdf`](report/Shadow_AI_Final_Research_Report.pdf) | Complete A4 report with APA 7th references |
+| **Final Research Report** | [`report/Shadow_AI_Final_Report_Revised.pdf`](report/Shadow_AI_Final_Report_Revised.pdf) | Complete A4 report with APA 7th references |
 | **Presentation Slides** | [`presentation/Shadow-AI-in-Software-Development.pptx`](presentation/Shadow-AI-in-Software-Development.pptx) | Final defense presentation deck |
 | **Group Contribution Statement** | [`report/group-contribution-statement.md`](report/group-contribution-statement.md) | Individual member responsibilities & sign-off |
 | **AI Usage Declaration** | [`report/ai-usage-declaration.md`](report/ai-usage-declaration.md) | Scope of generative AI assistance & verification |
