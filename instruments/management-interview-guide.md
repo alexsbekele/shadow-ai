@@ -1,13 +1,11 @@
 # Management Interview Guide
 
-**Project:** Shadow AI in Software Development: Organizational Governance and Developer Workarounds in Addis Ababa
-**Target Population:** Team leads, senior engineers, and IT/security managers involved in software development workflows or organizational IT policies in local software companies, fintech teams, and organizational IT departments in Addis Ababa, Ethiopia
-**Target Sample Size:** 4–6 participants (purposive sampling)
-**Target Duration:** 20–30 minutes
-**Format:** Semi-structured interview (7 core open-ended questions, optional follow-up probes, closing question)
-**Status:** Final wording taken from the Management Interview Guide PDF; local-context probes, mapping, and validation notes carried over from the approved draft. 
-
----
+- **Project:** Shadow AI in Software Development: Organizational Governance and Developer Workarounds in Addis Ababa
+- **Target Population:** Team leads, senior engineers, and IT/security managers involved in software development workflows or organizational IT policies in Addis Ababa, Ethiopia
+- **Target Sample Size:** 4–6 participants (purposive sampling)
+- **Target Duration:** 20–30 minutes
+- **Format:** Semi-structured interview (7 core open-ended questions, optional follow-up probes, closing question)
+- **Status:** Final wording taken from the Management Interview Guide PDF; local-context probes, mapping, and validation notes carried over from the approved draft. 
 
 ## Purpose of the Interview
 
