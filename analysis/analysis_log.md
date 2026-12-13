@@ -1,6 +1,6 @@
 # Analysis log (decisions, in order)
 
-1. Raw export: 16 form submissions (kept locally, not committed).
+1. Raw export: 16 form submissions (Excel export archived at `data/raw/survey/google-forms-export.xlsx`, containing no names, emails, or employer identifiers; local CSV working copy `data/survey_raw_DO_NOT_COMMIT.csv` kept gitignored).
 2. Excluded 2 submissions with consent = "No". Analyzed n = 14.
 3. Anonymized: removed Timestamp and consent columns, added IDs R01-R14 -> `data/processed/survey/survey_clean.csv`.
 4. Q4 has one blank (R03); Q21 (optional open-ended) has no responses.

@@ -26,7 +26,7 @@
 | D5 | **No composite scores or Cronbach's alpha.** The deployed form uses single items for each construct, so subscale reliability cannot be computed. Single items are analyzed directly. |
 | D6 | **Outcome variable.** Instead of a D2-D5 composite, two outcomes were used: Q11 (how often confidential information is shared, ordinal) and a 0-4 count of sensitive information types in Q10. |
 | D7 | **No group comparisons.** Mann-Whitney U and Kruskal-Wallis tests were not run because subgroups (organization type, approval status) are too small with n = 14. |
-| D8 | **Interview guide.** Seven questions were used, not ten, with no sub-probes and no separate probe on regulation. Regulations were mentioned unprompted by P02 (Proclamation No. 1321/2024) and P03 (National Bank of Ethiopia directives). Proclamation No. 1426/2026 was not mentioned. |
+| D8 | **Interview guide.** Seven core questions were used (rather than the ten-question v0.1 draft), without the separate `[Local probe]` regulatory sub-probes from the Markdown draft. Verbal pilot clarifications (Q3 monitoring probe; Q4 local PII examples) were applied per the December 10 pilot (`pilot-study/pilot-study-summary.md`). Regulations were mentioned unprompted by P02 (Proclamation No. 1321/2024) and P03 (National Bank of Ethiopia directives). Proclamation No. 1426/2026 was not mentioned. |
 | D9 | **Interview data format.** Data are interviewer notes, not audio or verbatim transcripts, so there was no audio-deletion step. Participants are coded P01-P03 (plan: MGR-01..). No secondary company IT/security documents (DOC-01..) were collected. |
 | D10 | **Anonymization.** The Timestamp and consent columns were removed and respondents were coded R01-R14 (plan: DEV-01..). |
 | D11 | **Skip logic.** The form had no skip logic, so there are no structural skips. The only blank among consenting respondents is Q4 (one respondent). Q21 (optional open-ended) received no responses. |
@@ -67,7 +67,7 @@
  
 * **Research questions:** RQ1, RQ2, RQ3.
 * **What was done:**
-  1. Raw Google Form export: 16 submissions. The 2 with Q1 = "No" were excluded (n = 14). The raw file is kept locally and is not in the repository.
+  1. Raw Google Form export: 16 submissions. The 2 with Q1 = "No" were excluded (n = 14). The raw Excel export (containing no names, emails, or employer identifiers) is archived at `data/raw/survey/google-forms-export.xlsx`; the converted local CSV working copy (`data/survey_raw_DO_NOT_COMMIT.csv`) used by `survey_analysis.py` is excluded from Git via `.gitignore`.
   2. No eligibility screening was available (D3). No names, emails, employer names, credentials, or source code are in the data.
   3. Timestamp and consent columns were removed and respondents coded R01-R14 (D10), producing `data/processed/survey/survey_clean.csv`.
   4. Agreement items were coded 1-5. Frequency items were coded never = 1, rarely = 2, sometimes = 3 (no "often" or "always" answers occurred on Q11). "Not sure" was treated as missing. Multi-select items were split on ";" (D5, D11).

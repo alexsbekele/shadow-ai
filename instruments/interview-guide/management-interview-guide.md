@@ -2,10 +2,10 @@
 
 - **Project:** Shadow AI in Software Development: Organizational Governance and Developer Workarounds in Addis Ababa
 - **Target Population:** Team leads, senior engineers, and IT/security managers involved in software development workflows or organizational IT policies in Addis Ababa, Ethiopia
-- **Target Sample Size:** 4–6 participants (purposive sampling)
-- **Target Duration:** 20–30 minutes
-- **Format:** Semi-structured interview (7 core open-ended questions, optional follow-up probes, closing question)
-- **Status:** Final wording taken from the Management Interview Guide PDF; local-context probes, mapping, and validation notes carried over from the approved draft. 
+- **Target Sample Size:** 4–6 participants (purposive sampling) · **Achieved:** `n = 3` (`P01`–`P03`)
+- **Target Duration:** 20–30 minutes *(pilot completed in 18 minutes)*
+- **Format:** Semi-structured interview (7 core open-ended questions, optional follow-up questions, closing question)
+- **Status:** Core wording aligned with [management-interview-guide.pdf](management-interview-guide.pdf), incorporating the December 10, 2026 pilot revisions to Q3 and Q4; optional `[Local probe]` items from the earlier draft and the RQ/objective mapping are preserved for documentation.
 
 ## Purpose of the Interview
 
@@ -15,7 +15,7 @@ This interview explores how organizations guide the use of AI tools in software 
 
 ## Interviewer Preparation and Ethical Protocol
 
-1. **Anonymization:** Assign each participant a code (e.g., `MGR-01`). Do **not** record personal names, employer names, actual source code, credentials, or confidential system configurations in notes, transcripts, or the final dataset.
+1. **Anonymization:** Assign each participant a code (e.g., `P01`–`P03`, matching `management-interview-guide.pdf`; earlier drafts used `MGR-01`). Do **not** record personal names, employer names, actual source code, credentials, or confidential system configurations in notes, transcripts, or the final dataset.
 2. **Pacing:** Use the optional follow-up probes selectively based on the participant's role (e.g., team lead vs. IT/security manager). Probes marked **[Local probe]** come from the approved draft and are lower priority if time is short.
 3. **Recording:** Audio recording is optional. Start recording only if the participant gives permission. If permission is not given, do not record, and take notes only if the participant agrees. Delete audio after anonymized transcription.
 4. **Secondary documents (optional):** At the end, ask whether the organization has a shareable, non-confidential IT or AI usage guideline for background context.
@@ -27,7 +27,7 @@ This interview explores how organizations guide the use of AI tools in software 
 | Field | Entry |
 | :--- | :--- |
 | Date | |
-| Interview ID (e.g., `MGR-01`) | |
+| Interview ID (e.g., `P01`) | |
 | Participant role | |
 | Interview mode (in person / online) | |
 | Interviewer | |
@@ -120,7 +120,7 @@ This interview explores how organizations guide the use of AI tools in software 
 ### Q4. What concerns does your organization have about information developers may share with AI tools? *(Theme 3: Outgoing data-exposure risk, ~5 min)*
 
 **Optional follow-up questions:**
-- Are source code, database information, logs, or customer information treated differently?
+- Are source code, database information, logs, or customer information *(such as names, phone numbers, or account details — pilot revision REV-02)* treated differently?
 - What guidance is given about sharing work information?
 - What should a developer do when unsure whether information can be shared?
 - **[Local probe]** Do developers have isolated test environments with synthetic (fake) data, or do they sometimes troubleshoot using real production logs or customer data?
@@ -245,15 +245,13 @@ This interview explores how organizations guide the use of AI tools in software 
 
 ---
 
-## Validation and Administration Notes
+## Validation and Administration Summary
 
-This guide was pilot-tested on December 10, 2026 with three senior software engineering students acting as manager proxies (18 minutes; revisions to Q3 and Q4 logged in `pilot-study/pilot-study-summary.md` and `pilot-study/revision-log.md`) and administered to `n = 3` technology leaders (`P01`–`P03`, December 8, 10, and 11, 2026; see `data/raw/interviews/PO1.pdf`–`PO3.pdf`). Original pre-administration checks:
+This guide was pilot-tested on December 10, 2026 with three senior software engineering students acting as manager proxies (18 minutes; verbal clarifications to Q3 monitoring prompts and Q4 local PII examples logged in [pilot-study-summary.md](../../pilot-study/pilot-study-summary.md) and [revision-log.md](../../pilot-study/revision-log.md)). It was administered to `n = 3` technology leaders (`P01`–`P03`, December 8, 10, and 11, 2026; anonymized notes archived in `data/raw/interviews/PO1.pdf`–`PO3.pdf`):
 
-1. **Timing and flow check:** run a mock interview to confirm that all seven questions and priority probes fit within 20–30 minutes. Adjust the time plan if needed.
-2. **Terminology and sensitivity check:** confirm that FX/payment-card probes (`Q2`), monitoring probes (`Q3`), and customer PII examples (`Q4`) are clear and do not cause reluctance.
-3. **Regulatory scope tailoring:** skip the NBE Directive probe for non-banking/non-fintech participants; confirm that participants are familiar enough with the proclamations to answer, and rephrase in general terms ("data protection rules") if not.
-4. **Citation check:** verify the proclamation and directive numbers, titles, and dates against official gazette sources before citing them in the final report.
-5. **Cross-instrument alignment:** after piloting, check that themes in `Q4` and `Q7` can be compared with the developer questionnaire items listed in the mapping table.
+1. **Administered scope:** Interviews used the 7 core questions in [management-interview-guide.pdf](management-interview-guide.pdf) together with the pilot-revised Q3/Q4 verbal prompts. The separate `[Local probe]` regulatory sub-probes listed above were not asked as standalone questions; however, `P02` (Proclamation No. 1321/2024) and `P03` (NBE directives) raised regulatory compliance unprompted (`analysis/analysis-plan.md` D8).
+2. **Data format & confidentiality:** Participants gave verbal consent to participate and to note-taking; no audio was recorded, and no secondary company IT/security guidelines were obtained (`analysis/analysis-plan.md` D9).
+3. **Citation verification:** All proclamation, directive, and literature citations were verified against primary sources in [references.md](../../references/references.md).
 
 ---
 

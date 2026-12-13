@@ -6,7 +6,7 @@
 * Management Semi-Structured Interview Guide ([management-interview-guide.md](../instruments/interview-guide/management-interview-guide.md))
 
 **Target Pilot Sample:** 3–5 peers (convenience peer sampling)  
-**Status:** Protocol Executed for Management Interview Guide (December 10, 2026; 3 peer proxies, see [pilot-study-summary.md](pilot-study-summary.md) and [revision-log.md](revision-log.md)). *Note: This protocol was drafted against the initial v0.1 instrument item codes (`Q0`, `S1–S5`, `B–H`, and interview `Q1–Q10`) prior to streamlining to the final v1.0 numbering (`Q1–Q21` and `Q1–Q7`). The Developer Questionnaire was not formally piloted.*
+**Execution Status (as of December 13, 2026):** Executed for the Management Interview Guide on December 10, 2026 (3 senior software engineering student proxies, 18 minutes; see [pilot-study-summary.md](pilot-study-summary.md) and [revision-log.md](revision-log.md)). The Developer Questionnaire was **not** formally piloted prior to Google Forms deployment, and individual per-session checklists were not archived in `feedback-checklist.md`. *Historical note: Sections 1–5 below preserve the pre-execution protocol drafted against the v0.1 item codes (`Q0`, `S1–S5`, `B–H`, and interview `Q1–Q10`) prior to streamlining to the final `Q1–Q21` and `Q1–Q7` numbering.*
 
 ---
 
@@ -109,10 +109,12 @@ The 3–5 peer pilot will systematically evaluate the following six areas:
 
 ---
 
-## 5. Readiness Criteria Before Main Data Collection
+## 5. Planned Readiness Criteria (Pre-Execution Baseline)
 
-The instruments will be considered ready for full deployment (`n` = 25–35 survey; `n` = 4–6 interviews) once:
-1. All 3–5 peer pilot sessions are completed and logged in [feedback-checklist.md](feedback-checklist.md).
-2. Median questionnaire completion time is within **10–15 minutes** and mock interview duration is within **20–30 minutes**.
-3. All clarity, terminology, response-option, skip-logic, and sensitivity issues identified in the pilot are resolved and recorded in [revision-log.md](revision-log.md).
-4. The `S3` experience eligibility threshold (6 vs. 12 months) is finalized in [developer-questionnaire.md](../instruments/questionnaire/developer-questionnaire.md).
+In the pre-execution protocol, the instruments were planned to be cleared for full deployment (`n` = 25–35 survey; `n` = 4–6 interviews) once:
+1. All 3–5 peer pilot sessions were completed and logged in [feedback-checklist.md](feedback-checklist.md).
+2. Median questionnaire completion time fell within **10–15 minutes** and mock interview duration within **20–30 minutes**.
+3. Clarity, terminology, response-option, skip-logic, and sensitivity issues were resolved and recorded in [revision-log.md](revision-log.md).
+4. The `S3` experience eligibility threshold (6 vs. 12 months) was finalized in [developer-questionnaire.md](../instruments/questionnaire/developer-questionnaire.md).
+
+**Actual Outcome:** Criteria 2 (18-minute interview duration) and 3 (two interview revisions logged as `REV-01` and `REV-02`) were met for the Management Interview Guide. The Developer Questionnaire was deployed directly without formal piloting, individual `feedback-checklist.md` forms were not archived, and the experience eligibility cutoff was not enforced in the deployed form (`analysis/analysis-plan.md` D3).

@@ -1,7 +1,7 @@
 # Research Implementation Plan
 
 **Project Title:** Shadow AI in Software Development: Organizational Governance and Developer Workarounds in Addis Ababa  
-**Basis:** Instructor-approved research proposal (`proposal/Shadow_AI_Approved_Proposal.pdf`) and project context (`.local/context/`).
+**Basis:** Instructor-approved research proposal ([Shadow_AI_Approved_Proposal.pdf](Shadow_AI_Approved_Proposal.pdf)). *(Note: [Shadow_AI_Research_Implementation_Plan.pdf](Shadow_AI_Research_Implementation_Plan.pdf) archives Sections 1–9 of this plan in PDF format; this Markdown file adds the final implementation status table below.)*
 
 ---
 
@@ -33,7 +33,7 @@ In keeping with an Information Systems (IS) governance and behavioral study grou
 
 The study is situated within local software companies, fintech teams, and organizational IT departments in **Addis Ababa, Ethiopia**.
 
-* **Primary Population 1 — Software Developers:** Professional software developers currently working in local software companies, fintech teams, or organizational IT departments in Addis Ababa, with **at least 6 to 12 months of work experience** *(the exact minimum threshold—6 vs. 12 months—will be finalized prior to participant screening)*.
+* **Primary Population 1 — Software Developers:** Professional software developers currently working in local software companies, fintech teams, or organizational IT departments in Addis Ababa, with **at least 6 to 12 months of work experience** *(baseline proposal criterion; in execution, the deployed Google Form did not apply an automated minimum-experience filter, so all 14 consenting respondents were analyzed—see [analysis-plan.md](../analysis/analysis-plan.md) D3)*.
 * **Primary Population 2 — Management and Technical Leads:** Team leads, senior engineers, or IT/security managers within participating or comparable local technology organizations in Addis Ababa who oversee software development workflows or IT policies.
 * **Secondary Sources:** Peer-reviewed IS and cybersecurity literature; Ethiopian technology regulations—specifically the *Personal Data Protection Proclamation No. 1321/2024* (FDRE, 2024), the *Critical Infrastructure Cybersecurity Protection Proclamation No. 1426/2026* (FDRE, 2026), and the National Bank of Ethiopia’s *Directive No. SBB/83/2022* (NBE, 2022); and non-confidential company IT or security guidelines where available.
 
@@ -73,16 +73,16 @@ The approved proposal specified the following sequence of instrument development
 
 * **Survey Anonymity and Data Minimization:** The developer questionnaire will be strictly anonymous. **No** personal names, employer names, credentials, or actual source code will be collected.
 * **Interview Confidentiality:** All interview notes and transcripts will be anonymized prior to analysis and storage.
-* **Consent, Data Governance, and Reporting:** Informed-consent wording, voluntary participation and withdrawal procedures, and data retention/destruction practices will be finalized before recruitment begins. Submitted datasets will be cleaned and anonymized, and an Ethics Statement will be prepared for inclusion as an optional appendix in the final report.
+* **Consent, Data Governance, and Reporting:** Informed-consent wording, voluntary participation, and data-minimization procedures were finalized prior to recruitment, submitted datasets were cleaned and anonymized (`data/processed/survey/survey_clean.csv`; `data/raw/interviews/PO1.pdf`–`PO3.pdf`), and an Ethics Statement is included as Appendix B in the final report (`report/Shadow_AI_Final_Report_Revised.pdf`).
 
 ---
 
 ## 7. Quantitative Analysis Plan
 
-Quantitative survey data will be analyzed using **Excel, SPSS, or Python** *(final tool to be confirmed prior to analysis)*:
+Quantitative survey data were analyzed using **Python** (`pandas`, `scipy`) via [`analysis/survey_analysis.py`](../analysis/survey_analysis.py) *(chosen from the approved Excel/SPSS/Python options)*:
 
-* **Descriptive Statistics (RQ1 & RQ3):** Frequencies, percentages, means, and standard deviations will summarize AI tool-use patterns, approval status, policy awareness, tool access levels, and informal prompt-cleaning habits.
-* **Inferential Analysis (RQ2):** **Spearman’s rank correlation** will test the relationships between the four workplace factors (*AI Policy Clarity*, *Access to Approved AI Tools*, *Workload Pressure*, and *Perceived Productivity Benefits*) and developers’ *Sensitive Information-Sharing* habits, alongside simple group comparisons where appropriate. *(Composite scoring rules for multi-item scales and grouping criteria will be finalized during instrument operationalization.)*
+* **Descriptive Statistics (RQ1 & RQ3):** Frequencies, percentages, means, and standard deviations summarize AI tool-use patterns, approval status, policy awareness, tool access levels, and informal prompt-cleaning habits.
+* **Inferential Analysis (RQ2):** **Spearman’s rank correlation** tests the relationships between the measured workplace factors (*AI Policy Clarity*, *Access to Approved AI Tools*, and *Workload Pressure*) and developers’ *Sensitive Information-Sharing* habits *(note: Perceived Productivity Benefits was omitted from the deployed form, and subgroup tests were not run due to `n = 14`; see `analysis/analysis-plan.md` D4–D7)*.
 
 ---
 
@@ -95,7 +95,7 @@ Qualitative data from anonymized management interview transcripts will be analyz
 3. **Perceived risks** (outgoing data exposure and incoming code vulnerabilities, alongside regulatory compliance)
 4. **Current safeguards** (formal controls and informal practices)
 
-Where non-confidential company IT or security guidelines are obtained, they will be reviewed as secondary context alongside the interview themes.
+Where non-confidential company IT or security guidelines were available, the plan was to review them as secondary context alongside the interview themes *(none were obtained during data collection)*.
 
 ---
 

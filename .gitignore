@@ -24,5 +24,15 @@ Thumbs.db
 ~$*.pptx
 ~$*.xlsx
 
-# Raw survey data (do not commit)
+# Raw survey data (do not commit local CSV working copies or raw audio)
 data/survey_raw_DO_NOT_COMMIT.csv
+data/raw/survey/*.csv
+*.mp3
+*.wav
+*.m4a
+*.ogg
+
+# Logs and editor backups
+*.log
+*.bak
+*.swp

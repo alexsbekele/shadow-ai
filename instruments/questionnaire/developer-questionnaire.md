@@ -2,10 +2,10 @@
 
 - **Project:** Shadow AI in Software Development: Organizational Governance and Developer Workarounds in Addis Ababa
 - **Target Population:** Professional software developers in local software companies, fintech teams, and organizational IT departments in Addis Ababa, Ethiopia
-- **Target Sample Size:** 25–35 developers across 3–5 organizations or technology teams (purposive and snowball sampling)
+- **Target Sample Size:** 25–35 developers across 3–5 organizations or technology teams (purposive and snowball sampling) · **Achieved:** `n = 14` consenting respondents (16 submissions)
 - **Estimated Completion Time:** 10–15 minutes (21 items)
 - **Format:** Anonymous online questionnaire (Google Forms): multiple-choice, checkbox, 5-point Likert-scale, and one optional open-ended item
-- **Status:** Final wording taken from the Google Forms version; structure, mapping, and validation notes carried over from the approved draft. 
+- **Status:** Deployed instrument record aligned with the live Google Form export ([developer-questionnaire2.pdf](developer-questionnaire2.pdf)) and cleaned dataset (`data/processed/survey/survey_clean.csv`). Post-hoc notes below document proposed pre-deployment revisions that were not applied to the live form.
 
 ## Participant Information and Informed Consent
 
@@ -30,8 +30,8 @@ Thank you for your time and participation.
 **Q1.** Do you agree to take part in this study? \*
 *(Mark only one oval.)*
 
-- ( ) Yes → *Continue to Q2*
-- ( ) No → *End of survey. Thank the respondent and close the form.*
+- ( ) Yes → *Skip to question 2*
+- ( ) No *(no explicit form termination branch in the deployed PDF; the 2 non-consenting respondents submitted blank forms and were excluded prior to analysis)*
 
 **Q2.** Which best describes your current role?
 *(Mark only one oval.)*
@@ -42,12 +42,12 @@ Thank you for your time and participation.
 - ( ) Other technical role
 
 **Q3.** How long have you worked in a software-related role?
-*(Mark only one oval.)* **[Validation Flag — eligibility cutoff]**
+*(Mark only one oval.)* *(Note: the 6- vs. 12-month eligibility cutoff was not enforced in the deployed form; all 14 consenting respondents were retained.)*
 
 - ( ) Less than 6 months
-- ( ) 6–11 months
-- ( ) 12–23 months
-- ( ) 2–5 years
+- ( ) 6 months–1 year
+- ( ) 1–2 years
+- ( ) 3–5 years
 - ( ) More than 5 years
 
 **Q4.** What type of organization do you work in?
@@ -79,12 +79,13 @@ Thank you for your time and participation.
 - [ ] AI coding assistants
 - [ ] IDE/editor plugins
 - [ ] Other
+- [ ] I do not use AI tools *(included in deployed form; unselected)*
 
 **Q7.** What do you mainly use AI tools for? *(Select all that apply.)*
 
 - [ ] Writing code
 - [ ] Debugging
-- [ ] Explaining code
+- [ ] Explaining code *(spelled "Explaning code" in the deployed Google Form)*
 - [ ] Testing
 - [ ] Documentation
 - [ ] Other
@@ -96,15 +97,15 @@ Thank you for your time and participation.
 - ( ) Some are approved
 - ( ) None are approved
 - ( ) I am not sure
+- ( ) I do not use AI tools *(included in deployed form; unselected)*
 
 **Q9.** How often do you use an AI tool that has not been officially approved?
 *(Mark only one oval.)*
 
 - ( ) Never
-- ( ) Rarely
+- ( ) Occasionally
 - ( ) Sometimes
 - ( ) Often
-- ( ) Always
 - ( ) Not sure
 
 → *Continue to Section C (Q10).*
@@ -153,6 +154,7 @@ Thank you for your time and participation.
 - ( ) Plugin with access to project files
 - ( ) Tool that can run commands or perform actions
 - ( ) Not sure
+- ( ) I do not use AI tools *(included in deployed form; unselected)*
 
 → *Continue to Section D (Q14).*
 
@@ -205,36 +207,38 @@ Thank you for your time and participation.
 
 ## Skip Logic Summary
 
-| From | Response | Go to |
+| From | Response | Deployed Form Behavior |
 | :--- | :--- | :--- |
-| Q1 | No | End of survey |
+| Q1 | No | No explicit branch configured in the deployed PDF; the 2 "No" respondents left Q2–Q21 blank and were excluded before analysis |
 | Q1 | Yes | Q2 |
 | Q4 | Any | Q5 |
 | Q5 | Yes | Q6 |
-| Q5 | No | Q14 (skips Sections B–C remainder) |
-| Q9 | Any | Q10 |
-| Q13 | Any | Q14 |
-| Q18 | Any | Q19 |
+| Q5 | No | Configured to skip to Q14 (not triggered because all 14 consenting respondents answered "Yes") |
+| Q13 | Any | Continues to Section D (Q14) |
+| Q18 | Any | Continues to Section E (Q19) |
 
-**Recommended additional logic** (optional, see Revision Notes): Q8 = "All are approved" → Q10; Q10 = "I do not share work information" → Q13.
+*Note: Optional skip logic for `Q8 = "All are approved"` and `Q10 = "I do not share work information"` was not implemented in the deployed form; consequently, there were no structural skips among the `n = 14` consenting respondents (see `analysis/analysis-plan.md` D11).*
 
 ---
 
 ## Coding Guide (for Analysis)
 
+This coding matches `analysis/survey_analysis.py` as executed on `n = 14`:
+
 | Item(s) | Coding | Notes |
 | :--- | :--- | :--- |
-| Q9, Q11, Q12 | Never = 1, Rarely = 2, Sometimes = 3, Often = 4, Always = 5 | "Not sure" = missing |
-| Q14–Q18 | Strongly disagree = 1 … Strongly agree = 5 | **Q17 is negatively worded**: reverse-code (6 − x) before combining with Q16 |
-| Q19 | Not concerned = 1 … Extremely concerned = 5 | |
-| Q8 | All approved = 1, Some = 2, None = 3 | "Not sure" = missing; treat as ordinal |
-| Q10 | One 0/1 indicator per option | Risk-exposure count: Work-related source code, Database structures, Error messages or logs, Customer-related information (range 0–4) |
-| Q13 | Website/browser = 1, Code-editor assistant = 2, Plugin with project-file access = 3, Tool that runs commands = 4 | Ordinal access level; "Not sure" = missing |
-| Q20 | Use without checking = 1, Review it or Test it = 2, Review and test = 3 | "I do not use AI-generated code" = not applicable |
-| Q6, Q7 | One 0/1 indicator per option | Descriptive only |
-| Q21 | Thematic coding | Qualitative; compare against interview themes |
+| Q9 | Never = 1, Occasionally = 2, Sometimes = 3, Often = 4 | "Not sure" = missing (`Always` was not an option in the deployed form) |
+| Q11, Q12 | Never = 1, Rarely = 2, Sometimes = 3, Often = 4, Always = 5 | "Not sure" = missing (no "Often" or "Always" occurred on Q11) |
+| Q14–Q18 | Strongly disagree = 1 … Strongly agree = 5 | Single items analyzed directly (no composite scores computed; Q17 reflects difficulty accessing approved tools) |
+| Q19 | Not concerned = 1 … Extremely concerned = 5 | Descriptive frequencies |
+| Q8 | Categorical / approval status | Descriptive frequencies (`All`, `Some`, `None`, `I am not sure`) |
+| Q10 | One 0/1 indicator per option | Sensitive-types count (`0–4`): Work-related source code, Database structures, Error messages or logs, Customer-related information |
+| Q13 | Categorical access mode | Descriptive frequencies (Website/browser, Editor assistant, Project-file plugin, Command-running tool, Not sure) |
+| Q20 | Categorical verification habit | Descriptive frequencies (Review and test, Test only, Use without checking) |
+| Q6, Q7 | One 0/1 indicator per option (semicolon-split in CSV) | Descriptive only |
+| Q21 | Open-ended text | Received 0 responses |
 
-With n = 25–35, report medians and IQRs, and use Spearman's rank correlation for ordinal associations. Treat results as exploratory.
+With `n = 14`, analysis reported counts, percentages, `M (SD)` for Likert items (`Q14–Q18`) and the sensitive-types count (`Q10`), and exploratory two-tailed Spearman's rank correlations (`survey_analysis.py`).
 
 ---
 
@@ -256,48 +260,47 @@ With n = 25–35, report medians and IQRs, and use Spearman's rank correlation f
 
 ---
 
-## Revision Notes (Changes from the Google Form PDF)
+## Pre-Deployment Revisions Proposed in Draft (Not Applied to Live Form)
 
-The wording of all 21 items follows the PDF. These structural and typographical corrections should be applied to the live form before piloting:
+During instrument review, the following edits were proposed against [developer-questionnaire2.pdf](developer-questionnaire2.pdf), but the live Google Form was deployed without applying them. They are preserved here for methodological transparency:
 
-1. **Q1 skip logic:** the PDF shows both "Yes" and "No" routing to Q2. "No" should end the survey (submit-and-close section).
-2. **Q3 answer options:** the PDF options ("6 months–1 year", "1–2 years", "3–5 years") overlap at 1 and 2 years and leave a gap between 2 and 3 years. Replaced with non-overlapping bands. Decide whether "Less than 6 months" (and possibly "6–11 months") screens respondents out.
-3. **Q6 and Q8:** removed the option "I do not use AI tools". Only respondents who answered "Yes" to Q5 reach these items, so the option is contradictory. Q13 likewise.
-4. **Q9 scale:** replaced "Occasionally / Sometimes" (near-synonyms) with "Rarely / Sometimes" and added "Always", matching the Q11–Q12 frequency scale.
-5. **Q7 typo:** "Explaning code" → "Explaining code".
-6. **Q17, Q18 formatting:** inconsistent capitalization of scale labels ("Strongly Agree" vs. "Strongly agree") standardized.
-7. **Q20–Q21:** the PDF export prints the number twice ("20. 20."). Delete the number from the question text in Google Forms.
-8. **Q13 skip:** the "Skip to question 14" on the PDF is section navigation only; no change needed.
-9. **Optional skip logic:** Q8 = "All are approved" → skip Q9; Q10 = "I do not share work information" → skip Q11–Q12.
-10. **Q18 wording:** "encourage developers" is third-person while the rest of the scale is personal. Consider "Workload or deadlines encourage me to use AI tools."
-11. **Q4 eligibility:** the form does not ask whether the respondent works in Addis Ababa; see Appendix item X1.
+1. **Q1 skip logic:** The PDF did not specify an explicit termination branch for "No" (though the 2 non-consenting respondents left Q2–Q21 blank and were excluded).
+2. **Q3 answer options:** The deployed options ("6 months–1 year", "1–2 years", "3–5 years") have boundary overlap at 1 and 2 years and a gap between 2 and 3 years, and no automated minimum-experience screen-out was configured.
+3. **Q6, Q8, and Q13:** Retained the option "I do not use AI tools" in the deployed form (0 selections among the 14 consenting AI users).
+4. **Q9 scale:** Deployed with "Occasionally" instead of "Rarely" and without an "Always" option; `survey_analysis.py` maps `"occasionally"` to 2.
+5. **Q7 typo:** Deployed form spelled "Explaning code".
+6. **Q16, Q18 capitalization:** Deployed form used `"Strongly Agree"` on Q16 and Q18 vs. `"Strongly agree"` on Q17 (handled via case-insensitive normalization in `survey_analysis.py`).
+7. **Q20–Q21 numbering:** Deployed PDF printed duplicated question numbers (`20. 20.`).
+8. **Optional skip logic:** Q8 = "All are approved" and Q10 = "I do not share work information" skip rules were not implemented.
+9. **Q18 wording:** Deployed with third-person phrasing ("encourage developers") rather than first-person ("encourage me").
+10. **Geographic eligibility:** No explicit "working in Addis Ababa" screening item was added (see Appendix item X1); recruitment targeted Addis Ababa software practitioners directly.
 
 ---
 
 ## Appendix: Optional Items from the Draft Not Covered by the Google Form
 
-The approved draft measured several constructs that the shorter Google Form does not capture. If the research questions require them, add the items below (all use the 5-point agreement scale unless noted). Each adds roughly 30 seconds.
+The approved proposal and early v0.1 draft included constructs that the deployed 21-item Google Form did not capture. None of `X1`–`X6` were added to the deployed form; their omission is documented in `analysis/analysis-plan.md` (D3–D4):
 
-| ID | Item | Draft source | Why add it |
+| ID | Item | Draft source | Impact of Omission |
 | :--- | :--- | :--- | :--- |
-| **X1** | Are you currently working in Addis Ababa, Ethiopia? (Yes / No → end survey) | S1 | Enforces the geographic eligibility criterion |
-| **X2** | Foreign-exchange (FX) shortages or international payment-card restrictions make it difficult to pay for approved or enterprise AI tools. | F3 | Local barrier central to RQ2; not covered by `Q16–Q17` |
-| **X3** | The lack of isolated test environments or synthetic (fake) test data increases pressure to debug directly with real data or logs. | G3 | Links workload to outgoing data-exposure risk |
-| **X4** | Using AI coding tools significantly increases my coding speed and task completion. | G4 | Perceived productivity benefit (RQ2 predictor) |
-| **X5** | Sharing private source code or customer data with free external AI tools creates serious security or legal risks for my organization. | H1 | Clearer risk-perception measure than `Q19` alone |
-| **X6** | Does your organization have a formal written AI policy? (Yes, clearly communicated / Yes, but vague / No / Do not know) | E1 | Distinguishes policy existence from policy clarity (`Q14–Q15`) |
+| **X1** | Are you currently working in Addis Ababa, Ethiopia? (Yes / No → end survey) | S1 | Geographic eligibility relied on purposive/snowball recruitment rather than a form gate |
+| **X2** | Foreign-exchange (FX) shortages or international payment-card restrictions make it difficult to pay for approved or enterprise AI tools. | F3 | FX/payment barriers were captured qualitatively in interviews (`P01`–`P03`) rather than in the survey |
+| **X3** | The lack of isolated test environments or synthetic (fake) test data increases pressure to debug directly with real data or logs. | G3 | Lack of synthetic test data emerged in interviews (`P01`) rather than survey items |
+| **X4** | Using AI coding tools significantly increases my coding speed and task completion. | G4 | Perceived productivity benefits (RQ2 IV4) were not measured in the survey |
+| **X5** | Sharing private source code or customer data with free external AI tools creates serious security or legal risks for my organization. | H1 | Risk concern was measured via `Q19` rather than a dedicated legal/security agreement item |
+| **X6** | Does your organization have a formal written AI policy? (Yes, clearly communicated / Yes, but vague / No / Do not know) | E1 | Policy clarity and awareness were measured via `Q14–Q15` only |
 
 ---
 
-## Validation and Deployment Notes
+## Validation and Deployment Summary
 
-This questionnaire was administered via Google Forms (`n = 16` submissions, `n = 14` consenting respondents analyzed). It was **not** formally pre-tested in the pilot study, and the pre-deployment `Revision Notes` and optional `Appendix` items (`X1`–`X6`) above were not incorporated into the deployed form (see `analysis/analysis-plan.md` Declarations D2–D6 and D11 for resulting analytical adjustments):
+This questionnaire was administered via Google Forms (`n = 16` submissions, `n = 14` consenting respondents analyzed; `data/raw/survey/google-forms-export.xlsx` and `data/processed/survey/survey_clean.csv`). Key execution facts (see `analysis/analysis-plan.md` Declarations D2–D6 and D11):
 
-1. **Peer pilot (3–5 peers):** check wording, skip logic (`Q1`, `Q5`), local terminology (e.g., "plugin", "logs", "customer-related information"), and completion time (target 10–15 minutes).
-2. **Experience cutoff:** finalize whether `Q3` "6–11 months" is included (6- vs. 12-month threshold) and configure screen-out accordingly.
-3. **Reliability limits:** most constructs are single items, so Cronbach's alpha is not available for them. For two-item pairs (`Q14–Q15`; `Q16`/reverse-coded `Q17`) report the Spearman–Brown coefficient or inter-item correlation. If composite scores are needed, add items from the Appendix.
-4. **Handling "Not sure" and "Prefer not to say":** code as missing and report counts, because they are substantively informative about policy awareness.
-5. **Ethics check:** confirm that the form collects no email, name, or IP-linked identifiers (turn off "Collect email addresses" and "Limit to 1 response" if it forces sign-in).
+1. **Pilot status:** The Developer Questionnaire was **not** formally pre-tested in the pilot study (only the Management Interview Guide was piloted on December 10, 2026).
+2. **Experience cutoff:** No minimum-experience screen was applied; 4 of 14 respondents (`28.6%`) reported `< 6 months` experience and 8 of 14 (`57.1%`) reported `< 1 year`.
+3. **Single-item measures:** Most constructs used single items, so Cronbach's alpha was not computed.
+4. **"Not sure" and blank handling:** In `Q4`, 1 respondent (`R03`) left organization type blank (`n = 13` valid). In `Q11`, 1 `"Not sure"` response (`R02`) was excluded from Spearman correlations (`n = 13` valid). `Q21` received 0 responses.
+5. **Anonymity check:** The deployed form did not collect names, email addresses, IP addresses, or employer identifiers; timestamps and consent columns were stripped during anonymization (`R01`–`R14`).
 
 ---
 

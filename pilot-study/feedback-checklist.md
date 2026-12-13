@@ -1,7 +1,7 @@
 # Pilot Study Feedback Checklist
 
 **Project:** Shadow AI in Software Development: Organizational Governance and Developer Workarounds in Addis Ababa  
-**Purpose:** Structured evaluation template for the **3–5 peer pilot sessions** following [pilot-protocol.md](pilot-protocol.md). *(Note: Item codes below reflect the v0.1 draft numbering prior to streamlining to `Q1–Q21` and `Q1–Q7`; see [pilot-study-summary.md](pilot-study-summary.md) for the completed interview guide pilot.)*  
+**Purpose:** Blank structured evaluation template prepared for the **3–5 peer pilot sessions** following [pilot-protocol.md](pilot-protocol.md). *(Historical template note: Item codes below reflect the v0.1 draft numbering prior to streamlining to `Q1–Q21` and `Q1–Q7`. In execution, only the Management Interview Guide was piloted on December 10, 2026, and consolidated findings were recorded directly in [pilot-study-summary.md](pilot-study-summary.md) and [revision-log.md](revision-log.md) rather than in separate per-session checklists; the Developer Questionnaire was not formally piloted.)*  
 **Instruments Evaluated:**
 * [developer-questionnaire.md](../instruments/questionnaire/developer-questionnaire.md) (Target: 10–15 minutes)
 * [management-interview-guide.md](../instruments/interview-guide/management-interview-guide.md) (Target: 20–30 minutes)

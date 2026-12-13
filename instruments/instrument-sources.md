@@ -1,6 +1,6 @@
 # Instrument Sources and Adaptation Notes
 
-The assignment asks for instruments adapted from previous research with proper citation. No item was copied word-for-word from a single validated AI-specific scale. Items were adapted from general Shadow IT and workaround research and reworded for AI coding tools in the Addis Ababa context. Items with no direct published source are marked **New** and should be described as researcher-developed in the methodology section of the report.
+The assignment asks for instruments adapted from previous research with proper citation. No item was copied word-for-word from a single validated AI-specific scale. Items were adapted from general Shadow IT and workaround research and reworded for AI coding tools in the Addis Ababa context. Items with no direct published source are marked **New** and are documented as researcher-developed in the study methodology.
 
 ## Developer questionnaire
 
@@ -41,7 +41,7 @@ The assignment asks for instruments adapted from previous research with proper c
 | Document | Used in | Note |
 |---|---|---|
 | Personal Data Protection Proclamation No. 1321/2024 | Q4 probe | Cross-border transfer and customer data |
-| Critical Infrastructure Cybersecurity Protection Proclamation No. 1426/2026 | Q4 probe | Cybersecurity compliance and software security rules |
+| Critical Infrastructure Cybersecurity Protection Proclamation No. 1426/2026 | Background & regulatory frame | Cybersecurity compliance and software security rules *(not raised unprompted by `P01`–`P03` during interviews; see `analysis/analysis-plan.md` D8)* |
 | NBE Directive No. SBB/83/2022 | Q4 probe (banking/fintech only) | Requirements for Information Technology (IT) Management of Banks |
 
 ## References (APA 7th edition)
