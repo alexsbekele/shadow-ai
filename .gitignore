@@ -1,8 +1,7 @@
-
-# Personal Antigravity environment
+# Personal setups
 .agents/
 .local/
-
+survey/
 # Python virtual environments
 .venv/
 venv/
