@@ -15,8 +15,8 @@ To maintain an accurate record of project progress, completed foundational work 
 | **Completed** | Project context and repository setup | Scope, research questions, and methodology decisions documented in `.local/context/`; repository folder structure initialized. |
 | **Completed** | Finalize operational details & instruments | Confirm experience cutoff (6 vs. 12 months), finalize informed-consent wording, and develop/adapt the questionnaire and interview guide. |
 | **Completed** | Pilot testing | Pilot-test the structured questionnaire with 3–5 peers and document any clarity revisions prior to distribution. |
-| **In Progress** | Participant recruitment & data collection | Conduct concurrent developer survey (`n` = 25–35) and management interviews (`n` = 4–6), and gather non-confidential IT guidelines where available. |
-| **In Progress** | Data cleaning, analysis, & integration | Execute quantitative analysis, qualitative thematic analysis, and side-by-side RQ1–RQ3 mixed-methods comparison. |
+| **completed** | Participant recruitment & data collection | Conduct concurrent developer survey (`n` = 25–35) and management interviews (`n` = 4–6), and gather non-confidential IT guidelines where available. |
+| **completed** | Data cleaning, analysis, & integration | Execute quantitative analysis, qualitative thematic analysis, and side-by-side RQ1–RQ3 mixed-methods comparison. |
 | **In Progress** | Final reporting & deliverables | Produce the final research report, anonymized dataset, analysis files, presentation slides, contribution statement, and AI usage declaration. |
 
 ---
