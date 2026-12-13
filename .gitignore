@@ -16,3 +16,5 @@ __pycache__/
 
 # Jupyter temporary files
 .ipynb_checkpoints/
+# Raw survey data (do not commit)
+data/survey_raw_DO_NOT_COMMIT.csv
