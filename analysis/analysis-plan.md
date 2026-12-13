@@ -129,4 +129,5 @@ Each declaration is repeated where it applies. Delete any that your team decides
 | `joint_display.md` | Integration table |
 | `analysis_log.md` | Decision log |
 | `README.md` | File guide and rerun steps |
+
  
